@@ -1,0 +1,623 @@
+sample.id,Body_Site,BarcodeSequence,LinkerPrimerSequence,Country,Pack_ID,Sample_Area,Sex,Race,Age,Event_Location,Season,BroadPMI,FinePMI,BMI,Weight_Status,MoD,Description
+AUT1-L4,Mouth,CGAGAGTTTGCGTACG,N,Austria,AUSTRIA-01,Mouth,Male,Central.European,76,Hospital,Autumn,Less24,6,22.8,Normal Weight,Natural,WCME_1577
+AUT10-L4,Mouth,CGAGAGTTGCTCTAGT,N,Austria,AUSTRIA-10,Mouth,Male,North.African,27,Indoors,Autumn,Less24,19,18.5,Normal Weight,Accident,WCME_1604
+AUT11-L4,Mouth,CGAGCGACTGCGTACG,N,Austria,AUSTRIA-11,Mouth,Male,Central.European,83,Hospital,Autumn,More73,85,26.4,Overweight,Natural,WCME_1607
+AUT12-L4,Mouth,CTGCGTAGTGCGTACG,N,Austria,AUSTRIA-12,Mouth,Male,Central.European,84,Hospital,Autumn,Less24,8,30.4,Class I Obesity,Natural,WCME_1610
+AUT13-L4,Mouth,TATAGCGAACGACGTG,N,Austria,AUSTRIA-13,Mouth,Male,Central.European,52,Indoors,Autumn,49-72,64,25.6,Overweight,Natural,WCME_1613
+AUT14-L4,Mouth,GACATAGTACGACGTG,N,Austria,AUSTRIA-14,Mouth,Male,Central.European,36,Indoors,Autumn,Less24,2,27.3,Overweight,Natural,WCME_1616
+AUT16-L4,Mouth,GACATAGTGACACTGA,N,Austria,AUSTRIA-16,Mouth,Male,Central.European,79,Indoors,Autumn,49-72,54,20.5,Normal Weight,Natural,WCME_1621
+AUT17-L4,Mouth,ACGCTACTGACACTGA,N,Austria,AUSTRIA-17,Mouth,Male,Central.European,45,Outdoor,Autumn,49-72,56,23.7,Normal Weight,Accident,WCME_1624
+AUT18-L4,Mouth,TGAGTACGGACACTGA,N,Austria,AUSTRIA-18,Mouth,Male,Indian,53,Hospital,Autumn,Less24,14,18.7,Normal Weight,Accident,WCME_1627
+AUT19-L4,Mouth,ACGCTACTTAGTGTAG,N,Austria,AUSTRIA-19,Mouth,Male,Central.European,85,Indoors,Autumn,49-72,54,26.6,Overweight,Natural,WCME_1630
+AUT2-L4_C,Mouth,CGTAGCGAGCTCTAGT,N,Austria,AUSTRIA-02,Mouth,Male,Central.European,75,Hospital,Autumn,Less24,23,24.5,Normal Weight,Natural,WCME_1580
+AUT20-L4,Mouth,ACGCTACTACGACGTG,N,Austria,AUSTRIA-20,Mouth,Male,Central.European,36,Indoors,Autumn,25-48,29,25.1,Overweight,Natural,WCME_1633
+AUT21-L4,Mouth,ACTACGACTAGTGTAG,N,Austria,AUSTRIA-21,Mouth,Female,Central.European,91,Outdoor,Autumn,Less24,17,25.5,Overweight,Natural,WCME_1636
+AUT22-L4,Mouth,GACATAGTTAGTGTAG,N,Austria,AUSTRIA-22,Mouth,Male,Central.European,18,Indoors,Autumn,25-48,30,25.4,Overweight,Suicide,WCME_1639
+AUT23-L4,Mouth,ACTACGACTGCGTACG,N,Austria,AUSTRIA-23,Mouth,Female,Central.European,82,Indoors,Autumn,More73,99,20,Normal Weight,Natural,WCME_1642
+AUT24-L4,Mouth,TATAGCGAGCTCTAGT,N,Austria,AUSTRIA-24,Mouth,Female,Central.European,84,Outdoor,Autumn,25-48,27,22.8,Normal Weight,Accident,WCME_1645
+AUT25-L4,Mouth,CGAAGTATACGACGTG,N,Austria,AUSTRIA-25,Mouth,Female,Central.European,52,Indoors,Autumn,25-48,29,18.8,Normal Weight,Suicide,WCME_1648
+AUT26-L4,Mouth,TATAGCGACGTCGCTA,N,Austria,AUSTRIA-26,Mouth,Male,Central.European,64,Indoors,Autumn,Less24,12,30.8,Class I Obesity,Natural,WCME_1651
+AUT27-L4,Mouth,ACGTGCGCATATACAC,N,Austria,AUSTRIA-27,Mouth,Male,Central.European,37,Indoors,Autumn,More73,100,24.4,Normal Weight,Accident,WCME_1654
+AUT28-L4_C,Mouth,TAGCAGCTTAGCGAGT,N,Austria,AUSTRIA-28,Mouth,Male,Central.European,66,Indoors,Autumn,Less24,23,50.8,Class III Obesity,Natural,WCME_1657
+AUT29-L4,Mouth,GTAACGAGTGCGTACG,N,Austria,AUSTRIA-29,Mouth,Male,Central.European,60,Indoors,Autumn,49-72,57,26.3,Overweight,Natural,WCME_1660
+AUT3-L4,Mouth,GCGTATACGCTCTAGT,N,Austria,AUSTRIA-03,Mouth,Male,Central.European,49,Outdoor,Autumn,Less24,1,30.1,Class I Obesity,Accident,WCME_1583
+AUT30-L4_C,Mouth,TAGCAGCTCTGCGTGT,N,Austria,AUSTRIA-30,Mouth,Male,Central.African,42,Outdoor,Autumn,Less24,8,29.5,Overweight,Natural,WCME_1663
+AUT4-L4,Mouth,GATCTACGACGACGTG,N,Austria,AUSTRIA-04,Mouth,Female,Turkish,63,Vehicle,Autumn,Less24,19,18.4,Underweight,Accident,WCME_1586
+AUT5-L4,Mouth,GATCTACGTAGTGTAG,N,Austria,AUSTRIA-05,Mouth,Female,Central.European,50,Vehicle,Autumn,49-72,68,26.3,Overweight,Accident,WCME_1589
+AUT6-L4,Mouth,CGTAGCGACGTCGCTA,N,Austria,AUSTRIA-06,Mouth,Male,Central.European,54,Indoors,Autumn,25-48,27,29.6,Overweight,Natural,WCME_1592
+AUT7-L4,Mouth,ATAGTACCATATACAC,N,Austria,AUSTRIA-07,Mouth,Female,Central.European,85,Indoors,Autumn,More73,206,31.6,Class I Obesity,Natural,WCME_1595
+AUT8-L4,Mouth,ACGTGCGCACGACGTG,N,Austria,AUSTRIA-08,Mouth,Male,Central.European,54,Indoors,Autumn,Less48,19-40,23.1,Normal Weight,Accident,WCME_1598
+AUT9-L4,Mouth,GTCTGCTACGTCGCTA,N,Austria,AUSTRIA-09,Mouth,Male,Central.European,55,Hospital,Autumn,Less24,13,28.4,Overweight,Accident,WCME_1601
+WCME_10,Mouth,GTAACGAGTACGAGAC,N,USA,2014-S2,Mouth,Female,White,42,Indoors,Spring,Less48,25-48,45.8,Morbid Obesity,Natural,WCME_10
+WCME_1004,Mouth,ACTACGACTAGCGAGT,N,USA,2015-S594,Mouth,Female,Black,39,Hospital,Winter,Less48,Less24,34.7,Obese,Accident,WCME_1004
+WCME_1007,Mouth,ACTACGACCGTGAGTG,N,USA,2015-S219,Mouth,Female,White,54,Indoors,Spring,Less48,Less24,32.8,Obese,Natural,WCME_1007
+WCME_1008,Mouth,ACTACGACGGATATCT,N,USA,2015-S527,Mouth,Female,Black,42,Hospital,Winter,Less48,Less24,45.7,Morbid Obesity,Natural,WCME_1008
+WCME_1010,Mouth,GTCTGCTAATCGTACG,N,USA,2015-S442,Mouth,Female,White,56,Outdoors,Winter,Less48,Less24,29.7,Overweight,Homicide,WCME_1010
+WCME_1012,Mouth,GTCTGCTATAGCGAGT,N,USA,2015-S595,Mouth,Female,Black,36,Indoors,Winter,Less48,25-48,31.7,Obese,Accident,WCME_1012
+WCME_1024,Mouth,GTCTATGAGGATATCT,N,USA,2015-S150,Mouth,Female,White,47,Indoors,Spring,Less48,Less24,30.7,Obese,Natural,WCME_1024
+WCME_104,Mouth,TAGCAGCTGATCGTGT,N,USA,2014-S21,Mouth,Male,Black,50,Indoors,Spring,Less48,25-48,19.1,Normal Weight,Natural,WCME_104
+WCME_1040,Mouth,CGAGAGTTGATCGTGT,N,USA,2015-S157,Mouth,Male,White,59,Indoors,Summer,More48,Great73,31.7,Obese,Natural,WCME_1040
+WCME_1045,Mouth,GACATAGTTACGAGAC,N,USA,2015-S464,Mouth,Female,White,38,Vehicular,Autumn,Less48,Less24,67.7,Super Obese,Accident,WCME_1045
+WCME_1050,Mouth,ACGCTACTCTACTATA,N,USA,2015-S31,Mouth,Female,White,61,Hospital,Spring,Less48,25-48,19.8,Normal Weight,Accident,WCME_1050
+WCME_1056,Mouth,ACGCTACTGATCGTGT,N,USA,2015-S185,Mouth,Female,Black,52,Indoors,Spring,Less48,25-48,37,Severe Obesity,Natural,WCME_1056
+WCME_1061,Mouth,ACTCACTGTACGAGAC,N,USA,2015-S587,Mouth,Female,Black,56,Hospital,Winter,Less48,Less24,16.5,Underweight,Natural,WCME_1061
+WCME_1067,Mouth,TGAGTACGCGTTACTA,N,USA,2015-S460,Mouth,Male,White,48,Indoors,Winter,Less48,Less24,24.7,Normal Weight,Homicide,WCME_1067
+WCME_1069,Mouth,TGAGTACGTACGAGAC,N,USA,2015-S3,Mouth,Female,White,58,Indoors,Spring,Less48,Less24,26.5,Overweight,Suicide,WCME_1069
+WCME_1071,Mouth,TGAGTACGTCGACGAG,N,USA,2015-S443,Mouth,Male,White,46,Indoors,Winter,Less48,Less24,34.7,Obese,Suicide,WCME_1071
+WCME_1075,Mouth,CTGCGTAGCGTTACTA,N,USA,2015-S479,Mouth,Female,Black,42,Hospital,Autumn,Less48,Less24,24.5,Normal Weight,Accident,WCME_1075
+WCME_1083,Mouth,TAGTCTCCCGTTACTA,N,USA,2015-S165,Mouth,Female,Black,53,Indoors,Spring,Less48,Less24,25.3,Overweight,Natural,WCME_1083
+WCME_1096,Mouth,CGAGCGACGATCGTGT,N,USA,2015-S156,Mouth,Female,White,41,Indoors,Summer,Less48,25-48,18.6,Normal Weight,Suicide,WCME_1096
+WCME_1099,Mouth,ACTACGACCGTTACTA,N,USA,2015-S555,Mouth,Male,White,57,Indoors,Winter,Less48,Less24,23,Normal Weight,Suicide,WCME_1099
+WCME_1100,Mouth,ACTACGACAGAGTCAC,N,USA,2015-S68,Mouth,Female,Black,48,Hospital,Spring,Less48,Less24,25.4,Overweight,Accident,WCME_1100
+WCME_111,Mouth,GTAACGAGCGTGAGTG,N,USA,2014-S22,Mouth,Male,White,55,Indoors,Spring,Less48,25-48,26.9,Overweight,Natural,WCME_111
+WCME_1120,Mouth,GTCTATGAGATCGTGT,N,USA,2015-S487,Mouth,Male,White,63,Indoors,Summer,More48,49-72,24.4,Normal Weight,Suicide,WCME_1120
+WCME_1124,Mouth,TATAGCGAAGAGTCAC,N,USA,2015-S475,Mouth,Female,Black,62,Vehicular,Winter,Less48,Less24,22.9,Normal Weight,Homicide,WCME_1124
+WCME_1132,Mouth,CTCGACTTTAGCGAGT,N,USA,2015-S523,Mouth,Female,Black,35,Indoors,Winter,Less48,Less24,35.8,Severe Obesity,Accident,WCME_1132
+WCME_1134,Mouth,CTCGACTTTCATCGAG,N,USA,2015-S598,Mouth,Female,White,21,Vehicular,Winter,Less48,Less24,25.9,Overweight,Suicide,WCME_1134
+WCME_1137,Mouth,CTCGACTTGACACCGT,N,USA,2015-S553,Mouth,Male,Black,60,Indoors,Winter,More48,49-72,26.6,Overweight,Natural,WCME_1137
+WCME_1152,Mouth,TAGCAGCTGGATATCT,N,USA,2015-S340,Mouth,Male,White,55,Outdoors,Autumn,Less48,Less24,30.7,Obese,Suicide,WCME_1152
+WCME_1160,Mouth,TCTCTATGGGATATCT,N,USA,2015-S577,Mouth,Male,Black,37,Hospital,Winter,Less48,Less24,28.4,Overweight,Homicide,WCME_1160
+WCME_1162,Mouth,GATCTACGATCGTACG,N,USA,2015-S8,Mouth,Female,White,55,Indoors,Spring,Less48,25-48,14,Underweight,Suicide,WCME_1162
+WCME_1165,Mouth,GATCTACGCTGCGTGT,N,USA,2015-S396,Mouth,Male,Black,27,Outdoors,Autumn,Less48,Less24,21.4,Normal Weight,Homicide,WCME_1165
+WCME_1169,Mouth,GATCTACGGACACCGT,N,USA,2015-S596,Mouth,Male,Black,26,Outdoors,Winter,Less48,Less24,36,Severe Obesity,Homicide,WCME_1169
+WCME_1173,Mouth,GTAACGAGCTGCGTGT,N,USA,2015-S370,Mouth,Female,Black,46,Indoors,Summer,Less48,25-48,25.5,Overweight,Accident,WCME_1173
+WCME_118,Mouth,CTCGACTTTACGAGAC,N,USA,2014-S24,Mouth,Male,Black,32,Outdoors,Spring,Less48,25-48,22.6,Normal Weight,Homicide,WCME_118
+WCME_1184,Mouth,ACGTGCGCGGATATCT,N,USA,2015-S378,Mouth,Male,White,64,Indoors,Summer,Less48,Less24,29,Overweight,Suicide,WCME_1184
+WCME_1196,Mouth,GCGTATACTAGCGAGT,N,USA,2015-S55,Mouth,Female,White,79,Indoors,Spring,Less48,25-48,32.3,Obese,Suicide,WCME_1196
+WCME_1197,Mouth,GCGTATACCTGCGTGT,N,USA,2015-S496,Mouth,Male,White,56,Indoors,Summer,Less48,Less24,36.9,Severe Obesity,Accident,WCME_1197
+WCME_1203,Mouth,TGCTCGTAACTATCTG,N,USA,2015-S582,Mouth,Female,Black,43,Hospital,Winter,Less48,Less24,19,Normal Weight,Homicide,WCME_1203
+WCME_1224,Mouth,CGTAGCGAGGATATCT,N,USA,2015-S175,Mouth,Male,Black,18,Indoors,Summer,Less48,25-48,28.2,Overweight,Homicide,WCME_1224
+WCME_1228,Mouth,CTCGACTTAGAGTCAC,N,USA,2015-S419,Mouth,Female,Black,26,Vehicular,Autumn,Less48,Less24,30.3,Obese,Accident,WCME_1228
+WCME_123,Mouth,GCGTATACGACACCGT,N,USA,2014-S25,Mouth,Female,White,58,Indoors,Spring,Less48,25-48,18.5,Normal Weight,Natural,WCME_123
+WCME_1239,Mouth,CGAAGTATTCGACGAG,N,USA,2015-S568,Mouth,Male,White,53,Indoors,Winter,Less48,25-48,25.1,Overweight,Natural,WCME_1239
+WCME_1241,Mouth,CGAAGTATGTCAGATA,N,USA,2015-S375,Mouth,Female,White,23,Indoors,Summer,Less48,Less24,23,Normal Weight,Accident,WCME_1241
+WCME_1265,Mouth,GATCTACGGTCAGATA,N,USA,2015-S494,Mouth,Male,White,52,Indoors,Summer,Less48,25-48,33.1,Obese,Natural,WCME_1265
+WCME_1268,Mouth,GTAACGAGAGAGTCAC,N,USA,2015-S425,Mouth,Male,White,36,Indoors,Autumn,Less48,Less24,31.5,Obese,Suicide,WCME_1268
+WCME_1270,Mouth,GTAACGAGACGTCTCG,N,USA,2015-S559,Mouth,Male,Black,33,Hospital,Winter,Less48,Less24,40.3,Morbid Obesity,Homicide,WCME_1270
+WCME_1275,Mouth,ACGTGCGCCGTTACTA,N,USA,2015-S201,Mouth,Female,White,42,Indoors,Spring,Less48,Less24,22.5,Normal Weight,Suicide,WCME_1275
+WCME_1289,Mouth,ATAGTACCGTCAGATA,N,USA,2015-S215,Mouth,Female,Black,48,Indoors,Spring,Less48,Less24,24.4,Normal Weight,Accident,WCME_1289
+WCME_129,Mouth,ATAGTACCCGTGAGTG,N,USA,2014-S27,Mouth,Female,White,71,Indoors,Spring,Less48,Less24,unknown,Unknown,Natural,WCME_129
+WCME_1297,Mouth,GCGTATACGTCAGATA,N,USA,2015-S570,Mouth,Female,Black,20,Outdoors,Winter,Less48,Less24,26.1,Overweight,Accident,WCME_1297
+WCME_1317,Mouth,CGTAGCGATACGAGAC,N,USA,2015-S484,Mouth,Female,Black,43,Indoors,Summer,Less48,Less24,26.4,Overweight,Homicide,WCME_1317
+WCME_135,Mouth,ACGTGCGCACGTCTCG,N,USA,2014-S28,Mouth,Female,Black,71,Outdoors,Spring,Less48,Less24,30,Obese,Accident,WCME_135
+WCME_1445,Mouth,ACTCACTGGGATATCT,N,France,2016-S629,Mouth,Male,White,86,Indoors,Summer,Less24,<24,20.3,Normal Weight,Natural,2016-S629-L4
+WCME_1451,Mouth,GTCTGCTATCATCGAG,N,France,2016-S630,Mouth,Female,White,95,Indoors,Summer,Less24,<24,30.1,Class I Obesity,Natural,2016-S630-L4
+WCME_1457,Mouth,GTCTGCTAGACACCGT,N,France,2016-S631,Mouth,Female,White,65,Hospital,Summer,Less24,<24,23.9,Normal Weight,Natural,2016-S631-L4
+WCME_1463,Mouth,CTGCGTAGAGAGTCAC,N,France,2016-S632,Mouth,Female,White,85,Hospital,Summer,Less24,<24,31.5,Class I Obesity,Natural,2016-S632-L4
+WCME_1468,Mouth,TATAGCGACTGCGTGT,N,France,2016-S633,Mouth,Female,White,81,Indoors,Summer,More73,72-96,26.6,Overweight,Natural,2016-S633-L4
+WCME_1474,Mouth,ACTACGACACTATCTG,N,France,2016-S634,Mouth,Male,White,71,Hospital,Summer,25-48,24-36,22.9,Normal Weight,Natural,2016-S634-L4
+WCME_1480,Mouth,GTCTGCTAACTATCTG,N,France,2016-S635,Mouth,Male,White,65,Hospital,Summer,25-48,24-36,23.9,Normal Weight,Natural,2016-S635-L4
+WCME_1491,Mouth,TAGTCTCCTCATCGAG,N,France,2016-S637,Mouth,Female,White,90,Hospital,Summer,25-48,24-48,17.6,Underweight,Natural,2016-S637-L4
+WCME_1497,Mouth,CGAGAGTTGACACCGT,N,France,2016-S638,Mouth,Male,White,86,Hospital,Summer,25-48,24-48,22.5,Normal Weight,Natural,2016-S638-L4
+WCME_1502,Mouth,GACATAGTATCGTACG,N,France,2016-S639,Mouth,Male,White,84,Indoors,Autumn,25-48,24-48,20.5,Normal Weight,Natural,2016-S639-L4
+WCME_1512,Mouth,CGAGCGACTCGACGAG,N,France,2016-S641,Mouth,Male,White,77,Hospital,Autumn,Less24,<24,29.2,Overweight,Natural,2016-S641-L4
+WCME_1521,Mouth,CTGCGTAGGACACCGT,N,France,2016-S643,Mouth,Female,White,86,Indoors,Autumn,25-48,24-48,22.2,Normal Weight,Natural,2016-S643-L4
+WCME_1526,Mouth,TAGTCTCCTAGCGAGT,N,France,2016-S644,Mouth,Female,White,94,Hospital,Autumn,25-48,24-48,25,Overweight,Natural,2016-S644-L4
+WCME_1532,Mouth,TAGTCTCCGGATATCT,N,France,2016-S645,Mouth,Female,White,94,Indoors,Autumn,25-48,24-36,22.9,Normal Weight,Natural,2016-S645-L4
+WCME_1537,Mouth,TGAGTACGTAGCGAGT,N,France,2016-S646,Mouth,Female,White,80,Indoors,Autumn,25-48,24-36,27.5,Overweight,Natural,2016-S646-L4
+WCME_1543,Mouth,ACTACGACGACACCGT,N,France,2016-S647,Mouth,Female,White,89,Hospital,Autumn,25-48,24-36,26.2,Overweight,Accident,2016-S647-L4
+WCME_1547,Mouth,TGAGTACGAGAGTCAC,N,France,2016-S648,Mouth,Male,White,89,Hospital,Autumn,Less24,<24,28.1,Overweight,Natural,2016-S648-L4
+WCME_1552,Mouth,CGAGCGACCGTGAGTG,N,France,2016-S649,Mouth,Female,White,78,Hospital,Autumn,25-48,24-36,21.5,Normal Weight,Natural,2016-S649-L4
+WCME_1557,Mouth,CGAGAGTTTCGACGAG,N,France,2016-S650,Mouth,Female,White,84,Indoors,Winter,25-48,36-48,17.3,Underweight,Natural,2016-S650-L4
+WCME_1567,Mouth,GACATAGTTCGACGAG,N,France,2016-S652,Mouth,Female,White,91,Hospital,Winter,25-48,24-36,16.6,Underweight,Natural,2016-S652-L4
+WCME_1573,Mouth,CTGCGTAGTAGCGAGT,N,France,2016-S653,Mouth,Female,White,80,Indoors,Winter,25-48,24-36,26.1,Overweight,Natural,2016-S653-L4
+WCME_164,Mouth,ACGCTACTTCATCGAG,N,USA,2014-S36,Mouth,Female,White,40,Indoors,Spring,Less48,Less24,20.9,Normal Weight,Accident,WCME_164
+WCME_176,Mouth,ACGCTACTGGATATCT,N,USA,2014-S38,Mouth,Male,Black,61,Indoors,Spring,More48,Great73,17.2,Underweight,Natural,WCME_176
+WCME_188,Mouth,CGAGCGACCTGCGTGT,N,USA,2014-S40,Mouth,Female,White,44,Indoors,Spring,Less48,Less24,44.1,Morbid Obesity,Natural,WCME_188
+WCME_202,Mouth,ACGCTACTGACACCGT,N,USA,2014-S42,Mouth,Male,White,34,Indoors,Spring,Less48,25-48,36.4,Severe Obesity,Accident,WCME_202
+WCME_208,Mouth,ACTCACTGCTGCGTGT,N,USA,2014-S43,Mouth,Female,White,20,Indoors,Spring,Less48,25-48,25.2,Overweight,Accident,WCME_208
+WCME_215,Mouth,CTGCGTAGATCGTACG,N,USA,2014-S44,Mouth,Male,White,53,Indoors,Spring,More48,49-72,35,Severe Obesity,Accident,WCME_215
+WCME_222,Mouth,GTCTATGAGGATATCT,N,USA,2014-S45,Mouth,Male,Black,41,Indoors,Spring,Less48,25-48,47.1,Morbid Obesity,Natural,WCME_222
+WCME_23,Mouth,CGTAGCGAGGATATCT,N,USA,2014-S5,Mouth,Male,Black,22,Outdoors,Spring,Less48,25-48,23.2,Normal Weight,Homicide,WCME_23
+WCME_234,Mouth,CGAAGTATAGAGTCAC,N,USA,2014-S57,Mouth,Female,Black,50,Indoors,Spring,More48,49-72,24.8,Normal Weight,Accident,WCME_234
+WCME_238,Mouth,CGAAGTATGATCGTGT,N,USA,2014-S56,Mouth,Female,Black,60,Indoors,Spring,Less48,25-48,21.5,Normal Weight,Natural,WCME_238
+WCME_241,Mouth,TAGCAGCTCGTTACTA,N,USA,2014-S55,Mouth,Male,White,48,Indoors,Spring,Less48,25-48,29,Overweight,Natural,WCME_241
+WCME_251,Mouth,TCTCTATGTACGAGAC,N,USA,2014-S46,Mouth,Female,Black,66,Indoors,Spring,Less48,Less24,23.5,Normal Weight,Natural,WCME_251
+WCME_255,Mouth,TCTCTATGGTCAGATA,N,USA,2014-S52,Mouth,Male,Black,62,Indoors,Spring,More48,Great73,23.6,Normal Weight,Natural,WCME_255
+WCME_28,Mouth,GATCTACGCTACTATA,N,USA,2014-S6,Mouth,Male,White,30,Indoors,Spring,Less48,25-48,32.4,Obese,Suicide,WCME_28
+WCME_287,Mouth,ACGTGCGCACGTCTCG,N,USA,2014-S59,Mouth,Female,White,58,Indoors,Spring,Less48,Less24,29.8,Overweight,Suicide,WCME_287
+WCME_293,Mouth,ATAGTACCCTACTATA,N,USA,2014-S60,Mouth,Female,White,50,Indoors,Spring,Less48,Less24,22,Normal Weight,Accident,WCME_293
+WCME_305,Mouth,AACGCTGATACGAGAC,N,USA,2014-S71,Mouth,Female,Black,19,Indoors,Summer,Less48,25-48,22.3,Normal Weight,Accident,WCME_305
+WCME_311,Mouth,CTCGACTTATCGTACG,N,USA,2014-S74,Mouth,Male,Black,53,Outdoors,Summer,Less48,25-48,32.4,Obese,Accident,WCME_311
+WCME_317,Mouth,ACGTGCGCCGTTACTA,N,USA,2014-S75,Mouth,Male,Black,65,Outdoors,Summer,Less48,Less24,22.2,Normal Weight,Homicide,WCME_317
+WCME_323,Mouth,ACGTGCGCCGTGAGTG,N,USA,2014-S76,Mouth,Male,Black,68,Outdoors,Summer,Less48,Less24,32,Obese,Natural,WCME_323
+WCME_336,Mouth,TGCTCGTACTACTATA,N,USA,2014-S79,Mouth,Male,Black,32,Vehicular,Summer,Less48,Less24,28.9,Overweight,Homicide,WCME_336
+WCME_342,Mouth,GTAACGAGGATCGTGT,N,USA,2014-S80,Mouth,Female,White,50,Indoors,Summer,Less48,25-48,15.8,Underweight,Natural,WCME_342
+WCME_348,Mouth,CGAGAGTTGGATATCT,N,USA,2014-S82,Mouth,Female,White,42,Indoors,Summer,Less48,25-48,15.6,Underweight,Suicide,WCME_348
+WCME_35,Mouth,CGTAGCGAATCGTACG,N,USA,2014-S7,Mouth,Male,White,41,Indoors,Spring,Less48,25-48,27,Overweight,Accident,WCME_35
+WCME_355,Mouth,TGAGTACGCTGCGTGT,N,USA,2014-S83,Mouth,Male,White,24,Outdoors,Summer,Less48,25-48,26.7,Overweight,Accident,WCME_355
+WCME_362,Mouth,ACGCTACTATCGTACG,N,USA,2014-S84,Mouth,Male,Black,41,Indoors,Summer,Less48,25-48,37.2,Severe Obesity,Accident,WCME_362
+WCME_376,Mouth,GATCTACGGACACCGT,N,USA,2014-S85,Mouth,Male,Black,24,Outdoors,Summer,Less48,Less24,28.1,Overweight,Homicide,WCME_376
+WCME_383,Mouth,GATCTACGACTATCTG,N,USA,2014-S88,Mouth,Male,Black,43,Indoors,Summer,Less48,Less24,25,Overweight,Homicide,WCME_383
+WCME_389,Mouth,TCTCTATGCTGCGTGT,N,USA,2014-S91,Mouth,Male,White,31,Indoors,Summer,Less48,25-48,28.5,Overweight,Accident,WCME_389
+WCME_396,Mouth,ACGTGCGCACTATCTG,N,USA,2014-S92,Mouth,Male,White,40,Indoors,Summer,Less48,25-48,39.1,Severe Obesity,Accident,WCME_396
+WCME_4,Mouth,TGCTCGTAGGATATCT,N,USA,2014-S1,Mouth,Female,White,70,Indoors,Spring,Less48,25-48,14.9,Underweight,Natural,WCME_4
+WCME_403,Mouth,CGTAGCGACTGCGTGT,N,USA,2014-S106,Mouth,Female,White,24,Indoors,Summer,Less48,25-48,33.1,Obese,Accident,WCME_403
+WCME_410,Mouth,CTCGACTTCTACTATA,N,USA,2014-S110,Mouth,Female,White,61,Indoors,Summer,Less48,25-48,40.2,Morbid Obesity,Accident,WCME_410
+WCME_416,Mouth,CTCGACTTACGTCTCG,N,USA,2014-S111,Mouth,Female,Black,24,Outdoors,Summer,Less48,Less24,unknown,Unknown,Homicide,WCME_416
+WCME_42,Mouth,AACGCTGAACTATCTG,N,USA,2014-S8,Mouth,Female,White,40,Indoors,Spring,Less48,Less24,51.6,Super Obese,Accident,WCME_42
+WCME_422,Mouth,TCTCTATGACTATCTG,N,USA,2014-S114,Mouth,Male,Black,61,Indoors,Summer,More48,Great73,19.2,Normal Weight,Accident,WCME_422
+WCME_428,Mouth,ACGTGCGCCGTGAGTG,N,USA,2014-S116,Mouth,Female,Black,50,Indoors,Summer,More48,Great73,14.8,Underweight,Natural,WCME_428
+WCME_435,Mouth,TAGCAGCTTAGCGAGT,N,USA,2014-S118,Mouth,Female,White,28,Indoors,Summer,Less48,Less24,24,Normal Weight,Accident,WCME_435
+WCME_443,Mouth,TAGCAGCTACGTCTCG,N,USA,2014-S119,Mouth,Female,White,42,Indoors,Summer,Less48,25-48,35.3,Severe Obesity,Natural,WCME_443
+WCME_457,Mouth,TCTCTATGACGTCTCG,N,USA,2014-S132,Mouth,Male,White,65,Indoors,Summer,Less48,25-48,27.6,Overweight,Accident,WCME_457
+WCME_464,Mouth,ATAGTACCTCATCGAG,N,USA,2014-S140,Mouth,Male,Black,55,Indoors,Summer,Less48,25-48,18.4,Underweight,Natural,WCME_464
+WCME_470,Mouth,GATCTACGCTGCGTGT,N,USA,2014-S141,Mouth,Female,White,27,Indoors,Summer,Less48,25-48,26,Overweight,Accident,WCME_470
+WCME_477,Mouth,ACGTGCGCATCGTACG,N,USA,2014-S143,Mouth,Male,Black,66,Vehicular,Summer,Less48,25-48,23.5,Normal Weight,Accident,WCME_477
+WCME_484,Mouth,CTCGACTTCTGCGTGT,N,USA,2014-S146,Mouth,Male,Black,45,Indoors,Summer,Less48,Less24,48.1,Morbid Obesity,Natural,WCME_484
+WCME_49,Mouth,AACGCTGAGGATATCT,N,USA,2014-S9,Mouth,Female,White,49,Outdoors,Spring,Less48,25-48,26.8,Overweight,Homicide,WCME_49
+WCME_491,Mouth,GTAACGAGTCATCGAG,N,USA,2014-S147,Mouth,Male,White,33,Indoors,Summer,Less48,25-48,27.5,Overweight,Accident,WCME_491
+WCME_497,Mouth,ACGTGCGCGACACCGT,N,USA,2014-S300,Mouth,Female,Black,30,Indoors,Autumn,Less48,25-48,27.6,Overweight,Homicide,WCME_497
+WCME_503,Mouth,ACGTGCGCGTCAGATA,N,USA,2014-S347,Mouth,Male,White,40,Indoors,Autumn,More48,Great73,24.7,Normal Weight,Accident,WCME_503
+WCME_510,Mouth,ATAGTACCACGTCTCG,N,USA,2014-S348,Mouth,Female,Black,57,Indoors,Autumn,Less48,25-48,22.1,Normal Weight,Natural,WCME_510
+WCME_514,Mouth,ATAGTACCGATCGTGT,N,USA,2015-S1,Mouth,Male,Black,22,Outdoors,Spring,More48,Great73,18.1,Underweight,Homicide,WCME_514
+WCME_522,Mouth,TGCTCGTATACGAGAC,N,USA,2015-S13,Mouth,Male,White,36,Indoors,Winter,Less48,25-48,20.5,Normal Weight,Accident,WCME_522
+WCME_530,Mouth,TGCTCGTACGTTACTA,N,USA,2015-S14,Mouth,Female,White,27,Indoors,Winter,More48,49-72,20.4,Normal Weight,Accident,WCME_530
+WCME_538,Mouth,TGCTCGTAGTCAGATA,N,USA,2015-S15,Mouth,Male,White,49,Indoors,Winter,Less48,Less24,39.6,Severe Obesity,Natural,WCME_538
+WCME_546,Mouth,AACGCTGAACGTCTCG,N,USA,2015-S17,Mouth,Male,White,20,Indoors,Spring,Less48,Less24,35.9,Severe Obesity,Accident,WCME_546
+WCME_554,Mouth,GTAACGAGCGTGAGTG,N,USA,2015-S20,Mouth,Male,White,34,Indoors,Spring,Less48,25-48,44.9,Morbid Obesity,Accident,WCME_554
+WCME_56,Mouth,AACGCTGATCATCGAG,N,USA,2014-S10,Mouth,Male,Black,51,Indoors,Spring,Less48,25-48,27.5,Overweight,Natural,WCME_56
+WCME_561,Mouth,TAGCAGCTAGAGTCAC,N,USA,2015-S23,Mouth,Male,White,33,Indoors,Spring,Less48,Less24,27.3,Overweight,Accident,WCME_561
+WCME_569,Mouth,ATAGTACCTAGCGAGT,N,USA,2015-S25,Mouth,Male,Black,21,Vehicular,Spring,Less48,Less24,29.8,Overweight,Homicide,WCME_569
+WCME_576,Mouth,TAGCAGCTTCGACGAG,N,USA,2015-S27,Mouth,Male,Black,80,Hospital,Spring,Less48,25-48,29.2,Overweight,Natural,WCME_576
+WCME_599,Mouth,CGAAGTATTAGCGAGT,N,USA,2015-S34,Mouth,Female,Black,44,Hospital,Spring,More48,49-72,30.6,Obese,Accident,WCME_599
+WCME_613,Mouth,CGTAGCGATCGACGAG,N,USA,2015-S39,Mouth,Female,White,31,Hospital,Spring,Less48,25-48,30.1,Obese,Accident,WCME_613
+WCME_62,Mouth,TCTCTATGTCATCGAG,N,USA,2014-S12,Mouth,Male,White,42,Indoors,Spring,Less48,Less24,41.1,Morbid Obesity,Accident,WCME_62
+WCME_639,Mouth,TCTCTATGTCATCGAG,N,USA,2015-S44,Mouth,Male,White,31,Indoors,Spring,Less48,25-48,31,Obese,Accident,WCME_639
+WCME_647,Mouth,CGAAGTATCGTGAGTG,N,USA,2015-S48,Mouth,Male,Black,38,Indoors,Spring,Less48,Less24,17.7,Underweight,Accident,WCME_647
+WCME_655,Mouth,GATCTACGGACACCGT,N,USA,2015-S49,Mouth,Female,Black,47,Outdoors,Spring,Less48,Less24,31.6,Obese,Accident,WCME_655
+WCME_663,Mouth,GATCTACGTACGAGAC,N,USA,2015-S51,Mouth,Male,Black,25,Indoors,Spring,Less48,Less24,35.2,Severe Obesity,Homicide,WCME_663
+WCME_671,Mouth,AACGCTGATAGCGAGT,N,USA,2015-S57,Mouth,Male,Black,49,Indoors,Spring,Less48,25-48,33.8,Obese,Accident,WCME_671
+WCME_678,Mouth,GCGTATACCGTGAGTG,N,USA,2015-S58,Mouth,Female,White,49,Indoors,Spring,Less48,25-48,53.7,Super Obese,Accident,WCME_678
+WCME_686,Mouth,CGAAGTATATCGTACG,N,USA,2015-S63,Mouth,Male,White,42,Indoors,Spring,More48,49-72,29.4,Overweight,Accident,WCME_686
+WCME_69,Mouth,CGAAGTATTAGCGAGT,N,USA,2014-S13,Mouth,Male,White,43,Indoors,Spring,Less48,Less24,27.4,Overweight,Natural,WCME_69
+WCME_694,Mouth,CGTAGCGAGACACCGT,N,USA,2015-S65,Mouth,Male,White,62,Hospital,Spring,Less48,25-48,32.1,Obese,Natural,WCME_694
+WCME_702,Mouth,TGCTCGTAACTATCTG,N,USA,2015-S67,Mouth,Male,Black,26,Hospital,Spring,Less48,25-48,27,Overweight,Homicide,WCME_702
+WCME_709,Mouth,AACGCTGAATCGTACG,N,USA,2015-S70,Mouth,Male,Black,88,Indoors,Spring,Less48,25-48,16.8,Underweight,Natural,WCME_709
+WCME_717,Mouth,ACGTGCGCATCGTACG,N,USA,2015-S72,Mouth,Male,White,79,Hospital,Winter,Less48,25-48,25.2,Overweight,Accident,WCME_717
+WCME_725,Mouth,GTAACGAGTAGCGAGT,N,USA,2015-S74,Mouth,Male,Black,34,Hospital,Winter,Less48,25-48,33.5,Obese,Homicide,WCME_725
+WCME_741,Mouth,GCGTATACGGATATCT,N,USA,2015-S78,Mouth,Female,White,44,Indoors,Spring,More48,49-72,32.1,Obese,Accident,WCME_741
+WCME_748,Mouth,TAGTCTCCCTGCGTGT,N,USA,2015-S79,Mouth,Male,White,28,Indoors,Spring,Less48,Less24,21.7,Normal Weight,Accident,WCME_748
+WCME_756,Mouth,CTGCGTAGGACACCGT,N,USA,2015-S82,Mouth,Male,White,49,Indoors,Spring,More48,Great73,30.8,Obese,Accident,WCME_756
+WCME_764,Mouth,GTCTGCTACTGCGTGT,N,USA,2015-S86,Mouth,Male,Black,55,Vehicular,Spring,More48,49-72,24.7,Normal Weight,Natural,WCME_764
+WCME_772,Mouth,CTGCGTAGCGTGAGTG,N,USA,2015-S88,Mouth,Female,White,24,Indoors,Spring,Less48,Less24,43.9,Morbid Obesity,Accident,WCME_772
+WCME_779,Mouth,GACATAGTGATCGTGT,N,USA,2015-S89,Mouth,Male,Black,70,Outdoors,Spring,Less48,Less24,21.5,Normal Weight,Accident,WCME_779
+WCME_787,Mouth,ACGCTACTGACACCGT,N,USA,2015-S92,Mouth,Female,Black,24,Hospital,Spring,Less48,Less24,27,Overweight,Natural,WCME_787
+WCME_795,Mouth,CGAGAGTTCTACTATA,N,USA,2015-S94,Mouth,Male,Black,53,Indoors,Spring,Less48,Less24,27.5,Overweight,Accident,WCME_795
+WCME_803,Mouth,GACATAGTATCGTACG,N,USA,2015-S96,Mouth,Male,White,46,Indoors,Spring,Less48,Less24,27.5,Overweight,Accident,WCME_803
+WCME_811,Mouth,GTCTATGATAGCGAGT,N,USA,2015-S97,Mouth,Female,White,36,Indoors,Spring,Less48,25-48,25.8,Overweight,Accident,WCME_811
+WCME_819,Mouth,TATAGCGAATCGTACG,N,USA,2015-S98,Mouth,Male,White,39,Indoors,Spring,Less48,25-48,28.7,Overweight,Accident,WCME_819
+WCME_827,Mouth,TATAGCGACTGCGTGT,N,USA,2015-S99,Mouth,Female,Black,61,Indoors,Spring,More48,Great73,44.3,Morbid Obesity,Natural,WCME_827
+WCME_834,Mouth,CGAGCGACATCGTACG,N,USA,2015-S141,Mouth,Male,Black,30,Indoors,Spring,Less48,25-48,21.6,Normal Weight,Homicide,WCME_834
+WCME_842,Mouth,CTGCGTAGTAGCGAGT,N,USA,2015-S176,Mouth,Male,Black,43,Indoors,Spring,More48,49-72,33.4,Obese,Homicide,WCME_842
+WCME_857,Mouth,CTGCGTAGTCGACGAG,N,USA,2015-S193,Mouth,Male,Black,26,Hospital,Spring,Less48,25-48,22.7,Normal Weight,Homicide,WCME_857
+WCME_864,Mouth,TAGTCTCCCGTGAGTG,N,USA,2015-S194,Mouth,Male,Black,23,Hospital,Spring,Less48,25-48,30,Obese,Accident,WCME_864
+WCME_872,Mouth,ACGCTACTGATCGTGT,N,USA,2015-S196,Mouth,Female,Black,27,Vehicular,Spring,Less48,Less24,unknown,Unknown,Accident,WCME_872
+WCME_880,Mouth,GTCTATGAGTCAGATA,N,USA,2015-S197,Mouth,Male,Black,20,Hospital,Spring,Less48,25-48,43.9,Morbid Obesity,Homicide,WCME_880
+WCME_888,Mouth,ACTACGACCGTTACTA,N,USA,2015-S203,Mouth,Male,Black,24,Vehicular,Spring,Less48,Less24,unknown,Unknown,Homicide,WCME_888
+WCME_89,Mouth,AACGCTGAGATCGTGT,N,USA,2014-S19,Mouth,Male,Black,28,Outdoors,Spring,Less48,Less24,24,Normal Weight,Homicide,WCME_89
+WCME_896,Mouth,GACATAGTTCATCGAG,N,USA,2015-S204,Mouth,Female,White,35,Indoors,Spring,Less48,Less24,36.6,Severe Obesity,Accident,WCME_896
+WCME_911,Mouth,TGAGTACGTCATCGAG,N,USA,2015-S209,Mouth,Male,White,20,Indoors,Spring,Less48,Less24,21.9,Normal Weight,Accident,WCME_911
+WCME_919,Mouth,CGAGCGACGGATATCT,N,USA,2015-S213,Mouth,Male,White,36,Indoors,Spring,Less48,Less24,31,Obese,Accident,WCME_919
+WCME_929,Mouth,ACTCACTGATCGTACG,N,USA,2014-S94,Mouth,Female,Black,26,Indoors,Summer,Less48,25-48,35.6,Severe Obesity,Suicide,WCME_929
+WCME_936,Mouth,CGAGAGTTGACACCGT,N,USA,2014-S121,Mouth,Male,White,34,Indoors,Summer,Less48,Less24,26.5,Overweight,Suicide,WCME_936
+WCME_942,Mouth,CGAGAGTTTCATCGAG,N,USA,2015-S64,Mouth,Female,White,45,Indoors,Spring,More48,49-72,31.8,Obese,Suicide,WCME_942
+WCME_954,Mouth,ACGCTACTATCGTACG,N,USA,2015-S579,Mouth,Male,White,31,Hospital,Winter,Less48,Less24,33.5,Obese,Suicide,WCME_954
+WCME_956,Mouth,ACGCTACTTAGCGAGT,N,USA,2015-S180,Mouth,Male,White,60,Outdoors,Spring,Less48,Less24,29,Overweight,Homicide,WCME_956
+WCME_958,Mouth,ACGCTACTTCATCGAG,N,USA,2015-S574,Mouth,Male,White,19,Outdoors,Winter,Less48,Less24,23.1,Normal Weight,Suicide,WCME_958
+WCME_963,Mouth,ACTCACTGACTATCTG,N,USA,2015-S514,Mouth,Female,White,18,Hospital,Winter,Less48,Less24,22,Normal Weight,Accident,WCME_963
+WCME_965,Mouth,ACTCACTGCTGCGTGT,N,USA,2015-S47,Mouth,Female,Black,39,Indoors,Spring,Less48,25-48,39.8,Severe Obesity,Suicide,WCME_965
+WCME_968,Mouth,ACTCACTGGGATATCT,N,USA,2015-S512,Mouth,Male,White,51,Indoors,Winter,Less48,Less24,24.6,Normal Weight,Natural,WCME_968
+WCME_973,Mouth,TGAGTACGCTGCGTGT,N,USA,2015-S158,Mouth,Male,Black,54,Indoors,Summer,Less48,25-48,28.1,Overweight,Natural,WCME_973
+WCME_999,Mouth,CGAGCGACCGTGAGTG,N,USA,2015-S184,Mouth,Male,Black,53,Indoors,Spring,More48,49-72,27.8,Overweight,Natural,WCME_999
+AUT1-L3,Nose,GTCTGCTAATATACAC,N,Austria,AUSTRIA-01,Nose,Male,Central.European,76,Hospital,Autumn,Less24,6,22.8,Normal Weight,Natural,WCME_1576
+AUT10-L3,Nose,CGAGCGACGACACTGA,N,Austria,AUSTRIA-10,Nose,Male,North.African,27,Indoors,Autumn,Less24,19,18.5,Normal Weight,Accident,WCME_1603
+AUT11-L3,Nose,CGAGAGTTGACACTGA,N,Austria,AUSTRIA-11,Nose,Male,Central.European,83,Hospital,Autumn,More73,85,26.4,Overweight,Natural,WCME_1606
+AUT12-L3,Nose,CGAGAGTTACGACGTG,N,Austria,AUSTRIA-12,Nose,Male,Central.European,84,Hospital,Autumn,Less24,8,30.4,Class I Obesity,Natural,WCME_1609
+AUT13-L3,Nose,AACGCTGACGTCGCTA,N,Austria,AUSTRIA-13,Nose,Male,Central.European,52,Indoors,Autumn,49-72,64,25.6,Overweight,Natural,WCME_1612
+AUT14-L3,Nose,CGAGAGTTTAGTGTAG,N,Austria,AUSTRIA-14,Nose,Male,Central.European,36,Indoors,Autumn,Less24,2,27.3,Overweight,Natural,WCME_1615
+AUT16-L3,Nose,ACGCTACTTGCGTACG,N,Austria,AUSTRIA-16,Nose,Male,Central.European,79,Indoors,Autumn,49-72,54,20.5,Normal Weight,Natural,WCME_1620
+AUT17-L3,Nose,ACTCACTGCGTCGCTA,N,Austria,AUSTRIA-17,Nose,Male,Central.European,45,Outdoor,Autumn,49-72,56,23.7,Normal Weight,Accident,WCME_1623
+AUT18-L3,Nose,GACATAGTATATACAC,N,Austria,AUSTRIA-18,Nose,Male,Indian,53,Hospital,Autumn,Less24,14,18.7,Normal Weight,Accident,WCME_1626
+AUT19-L3,Nose,CGAGAGTTCGTCGCTA,N,Austria,AUSTRIA-19,Nose,Male,Central.European,85,Indoors,Autumn,49-72,54,26.6,Overweight,Natural,WCME_1629
+AUT2-L3,Nose,CTCGACTTCTAGAGCT,N,Austria,AUSTRIA-02,Nose,Male,Central.European,75,Hospital,Autumn,Less24,23,24.5,Normal Weight,Natural,WCME_1579
+AUT20-L3,Nose,GACATAGTTGCGTACG,N,Austria,AUSTRIA-20,Nose,Male,Central.European,36,Indoors,Autumn,25-48,29,25.1,Overweight,Natural,WCME_1632
+AUT21-L3,Nose,ACTCACTGGCTCTAGT,N,Austria,AUSTRIA-21,Nose,Female,Central.European,91,Outdoor,Autumn,Less24,17,25.5,Overweight,Natural,WCME_1635
+AUT22-L3,Nose,ACTCACTGTGCGTACG,N,Austria,AUSTRIA-22,Nose,Male,Central.European,18,Indoors,Autumn,25-48,30,25.4,Overweight,Suicide,WCME_1638
+AUT23-L3,Nose,CGAGCGACCTAGAGCT,N,Austria,AUSTRIA-23,Nose,Female,Central.European,82,Indoors,Autumn,More73,99,20,Normal Weight,Natural,WCME_1641
+AUT24-L3,Nose,CGAGAGTTATATACAC,N,Austria,AUSTRIA-24,Nose,Female,Central.European,84,Outdoor,Autumn,25-48,27,22.8,Normal Weight,Accident,WCME_1644
+AUT25-L3,Nose,ACGCTACTCTAGAGCT,N,Austria,AUSTRIA-25,Nose,Female,Central.European,52,Indoors,Autumn,25-48,29,18.8,Normal Weight,Suicide,WCME_1647
+AUT26-L3,Nose,CGAGCGACACGACGTG,N,Austria,AUSTRIA-26,Nose,Male,Central.European,64,Indoors,Autumn,Less24,12,30.8,Class I Obesity,Natural,WCME_1650
+AUT27-L3,Nose,ACTCACTGCTAGAGCT,N,Austria,AUSTRIA-27,Nose,Male,Central.European,37,Indoors,Autumn,More73,100,24.4,Normal Weight,Accident,WCME_1653
+AUT28-L3,Nose,GTAACGAGGCTCTAGT,N,Austria,AUSTRIA-28,Nose,Male,Central.European,66,Indoors,Autumn,Less24,23,50.8,Class III Obesity,Natural,WCME_1656
+AUT29-L3,Nose,ACTCACTGACGACGTG,N,Austria,AUSTRIA-29,Nose,Male,Central.European,60,Indoors,Autumn,49-72,57,26.3,Overweight,Natural,WCME_1659
+AUT3-L3,Nose,GTCTATGAGCTCTAGT,N,Austria,AUSTRIA-03,Nose,Male,Central.European,49,Outdoor,Autumn,Less24,1,30.1,Class I Obesity,Accident,WCME_1582
+AUT30-L3,Nose,GACATAGTGCTCTAGT,N,Austria,AUSTRIA-30,Nose,Male,Central.African,42,Outdoor,Autumn,Less24,8,29.5,Overweight,Natural,WCME_1662
+AUT4-L3,Nose,CGAGCGACTAGTGTAG,N,Austria,AUSTRIA-04,Nose,Female,Turkish,63,Vehicle,Autumn,Less24,19,18.4,Underweight,Accident,WCME_1585
+AUT5-L3,Nose,TGAGTACGCTAGAGCT,N,Austria,AUSTRIA-05,Nose,Female,Central.European,50,Vehicle,Autumn,49-72,68,26.3,Overweight,Accident,WCME_1588
+AUT6-L3_C,Nose,GCGTATACGACACTGA,N,Austria,AUSTRIA-06,Nose,Male,Central.European,54,Indoors,Autumn,25-48,27,29.6,Overweight,Natural,WCME_1591
+AUT7-L3,Nose,ACTACGACCGTCGCTA,N,Austria,AUSTRIA-07,Nose,Female,Central.European,85,Indoors,Autumn,More73,206,31.6,Class I Obesity,Natural,WCME_1594
+AUT8-L3,Nose,GTAACGAGGACACTGA,N,Austria,AUSTRIA-08,Nose,Male,Central.European,54,Indoors,Autumn,Less48,19-40,23.1,Normal Weight,Accident,WCME_1597
+AUT9-L3,Nose,CTGCGTAGGACACTGA,N,Austria,AUSTRIA-09,Nose,Male,Central.European,55,Hospital,Autumn,Less24,13,28.4,Overweight,Accident,WCME_1600
+WCME_1000,Nose,CGAGCGACGGATATCT,N,USA,2015-S598,Nose,Female,White,21,Vehicular,Winter,Less48,Less24,25.9,Overweight,Suicide,WCME_1000
+WCME_1001,Nose,CGAGCGACGACACCGT,N,USA,2015-S555,Nose,Male,White,57,Indoors,Winter,Less48,Less24,23,Normal Weight,Suicide,WCME_1001
+WCME_1006,Nose,ACTACGACTCATCGAG,N,USA,2015-S185,Nose,Female,Black,52,Indoors,Spring,Less48,25-48,37,Severe Obesity,Natural,WCME_1006
+WCME_1009,Nose,ACTACGACGACACCGT,N,USA,2015-S157,Nose,Male,White,59,Indoors,Summer,More48,Great73,31.7,Obese,Natural,WCME_1009
+WCME_1019,Nose,GTCTATGAACTATCTG,N,USA,2015-S595,Nose,Female,Black,36,Indoors,Winter,Less48,25-48,31.7,Obese,Accident,WCME_1019
+WCME_1020,Nose,GTCTATGATAGCGAGT,N,USA,2015-S574,Nose,Male,White,19,Outdoors,Winter,Less48,Less24,23.1,Normal Weight,Suicide,WCME_1020
+WCME_103,Nose,ATAGTACCGGATATCT,N,USA,2014-S21,Nose,Male,Black,50,Indoors,Spring,Less48,25-48,19.1,Normal Weight,Natural,WCME_103
+WCME_1034,Nose,CGAGAGTTCTACTATA,N,USA,2015-S460,Nose,Male,White,48,Indoors,Winter,Less48,Less24,24.7,Normal Weight,Homicide,WCME_1034
+WCME_1035,Nose,CGAGAGTTCGTTACTA,N,USA,2015-S150,Nose,Female,White,47,Indoors,Spring,Less48,Less24,30.7,Obese,Natural,WCME_1035
+WCME_1047,Nose,GACATAGTTCGACGAG,N,USA,2015-S340,Nose,Male,White,55,Outdoors,Autumn,Less48,Less24,30.7,Obese,Suicide,WCME_1047
+WCME_1053,Nose,ACGCTACTTACGAGAC,N,USA,2015-S158,Nose,Male,Black,54,Indoors,Summer,Less48,25-48,28.1,Overweight,Natural,WCME_1053
+WCME_1064,Nose,ACTCACTGGATCGTGT,N,USA,2015-S487,Nose,Male,White,63,Indoors,Summer,More48,49-72,24.4,Normal Weight,Suicide,WCME_1064
+WCME_1066,Nose,TGAGTACGCTACTATA,N,USA,2015-S8,Nose,Female,White,55,Indoors,Spring,Less48,25-48,14,Underweight,Suicide,WCME_1066
+WCME_1068,Nose,TGAGTACGAGAGTCAC,N,USA,2015-S582,Nose,Female,Black,43,Hospital,Winter,Less48,Less24,19,Normal Weight,Homicide,WCME_1068
+WCME_1073,Nose,TGAGTACGGTCAGATA,N,USA,2015-S443,Nose,Male,White,46,Indoors,Winter,Less48,Less24,34.7,Obese,Suicide,WCME_1073
+WCME_1080,Nose,CTGCGTAGGATCGTGT,N,USA,2015-S527,Nose,Female,Black,42,Hospital,Winter,Less48,Less24,45.7,Morbid Obesity,Natural,WCME_1080
+WCME_1087,Nose,TAGTCTCCTCGACGAG,N,USA,2015-S201,Nose,Female,White,42,Indoors,Spring,Less48,Less24,22.5,Normal Weight,Suicide,WCME_1087
+WCME_1090,Nose,CGAGCGACCTACTATA,N,USA,2015-S3,Nose,Female,White,58,Indoors,Spring,Less48,Less24,26.5,Overweight,Suicide,WCME_1090
+WCME_1091,Nose,CGAGCGACCGTTACTA,N,USA,2015-S165,Nose,Female,Black,53,Indoors,Spring,Less48,Less24,25.3,Overweight,Natural,WCME_1091
+WCME_110,Nose,GTAACGAGGACACCGT,N,USA,2014-S22,Nose,Male,White,55,Indoors,Spring,Less48,25-48,26.9,Overweight,Natural,WCME_110
+WCME_1102,Nose,ACTACGACACGTCTCG,N,USA,2015-S175,Nose,Male,Black,18,Indoors,Summer,Less48,25-48,28.2,Overweight,Homicide,WCME_1102
+WCME_1110,Nose,GTCTGCTAACGTCTCG,N,USA,2015-S419,Nose,Female,Black,26,Vehicular,Autumn,Less48,Less24,30.3,Obese,Accident,WCME_1110
+WCME_1112,Nose,GTCTGCTAGATCGTGT,N,USA,2015-S494,Nose,Male,White,52,Indoors,Summer,Less48,25-48,33.1,Obese,Natural,WCME_1112
+WCME_1126,Nose,TATAGCGAACGTCTCG,N,USA,2015-S184,Nose,Male,Black,53,Indoors,Spring,More48,49-72,27.8,Overweight,Natural,WCME_1126
+WCME_1155,Nose,TCTCTATGACTATCTG,N,USA,2015-S514,Nose,Female,White,18,Hospital,Winter,Less48,Less24,22,Normal Weight,Accident,WCME_1155
+WCME_1166,Nose,GATCTACGTCATCGAG,N,USA,2015-S215,Nose,Female,Black,48,Indoors,Spring,Less48,Less24,24.4,Normal Weight,Accident,WCME_1166
+WCME_117,Nose,TAGCAGCTCGTTACTA,N,USA,2014-S24,Nose,Male,Black,32,Outdoors,Spring,Less48,25-48,22.6,Normal Weight,Homicide,WCME_117
+WCME_1208,Nose,TGCTCGTAGGATATCT,N,USA,2015-S425,Nose,Male,White,36,Indoors,Autumn,Less48,Less24,31.5,Obese,Suicide,WCME_1208
+WCME_1209,Nose,TGCTCGTAGACACCGT,N,USA,2015-S568,Nose,Male,White,53,Indoors,Winter,Less48,25-48,25.1,Overweight,Natural,WCME_1209
+WCME_1211,Nose,AACGCTGAACTATCTG,N,USA,2015-S596,Nose,Male,Black,26,Outdoors,Winter,Less48,Less24,36,Severe Obesity,Homicide,WCME_1211
+WCME_1218,Nose,CGTAGCGAATCGTACG,N,USA,2015-S464,Nose,Female,White,38,Vehicular,Autumn,Less48,Less24,67.7,Super Obese,Accident,WCME_1218
+WCME_1219,Nose,CGTAGCGAACTATCTG,N,USA,2015-S31,Nose,Female,White,61,Hospital,Spring,Less48,25-48,19.8,Normal Weight,Accident,WCME_1219
+WCME_122,Nose,TAGCAGCTACTATCTG,N,USA,2014-S25,Nose,Female,White,58,Indoors,Spring,Less48,25-48,18.5,Normal Weight,Natural,WCME_122
+WCME_1226,Nose,CTCGACTTCTACTATA,N,USA,2015-S370,Nose,Female,Black,46,Indoors,Summer,Less48,25-48,25.5,Overweight,Accident,WCME_1226
+WCME_1229,Nose,CTCGACTTTACGAGAC,N,USA,2015-S156,Nose,Female,White,41,Indoors,Summer,Less48,25-48,18.6,Normal Weight,Suicide,WCME_1229
+WCME_1252,Nose,TCTCTATGAGAGTCAC,N,USA,2015-S378,Nose,Male,White,64,Indoors,Summer,Less48,Less24,29,Overweight,Suicide,WCME_1252
+WCME_1255,Nose,TCTCTATGTCGACGAG,N,USA,2015-S559,Nose,Male,Black,33,Hospital,Winter,Less48,Less24,40.3,Morbid Obesity,Homicide,WCME_1255
+WCME_128,Nose,ACGTGCGCGGATATCT,N,USA,2014-S27,Nose,Female,White,71,Indoors,Spring,Less48,Less24,unknown,Unknown,Natural,WCME_128
+WCME_1290,Nose,GCGTATACCTACTATA,N,USA,2015-S211,Nose,Male,Black,62,Outdoors,Spring,Less48,25-48,24.8,Normal Weight,Suicide,WCME_1290
+WCME_1305,Nose,TGCTCGTAGTCAGATA,N,USA,2015-S475,Nose,Female,Black,62,Vehicular,Winter,Less48,Less24,22.9,Normal Weight,Homicide,WCME_1305
+WCME_1312,Nose,AACGCTGAGATCGTGT,N,USA,2015-S479,Nose,Female,Black,42,Hospital,Autumn,Less48,Less24,24.5,Normal Weight,Accident,WCME_1312
+WCME_1315,Nose,CGTAGCGACGTTACTA,N,USA,2015-S375,Nose,Female,White,23,Indoors,Summer,Less48,Less24,23,Normal Weight,Accident,WCME_1315
+WCME_134,Nose,AACGCTGAATCGTACG,N,USA,2014-S28,Nose,Female,Black,71,Outdoors,Spring,Less48,Less24,30,Obese,Accident,WCME_134
+WCME_1444,Nose,GACATAGTGGATATCT,N,France,2016-S629,Nose,Male,White,86,Indoors,Summer,Less24,<24,20.3,Normal Weight,Natural,2016-S629-L3
+WCME_1450,Nose,CGAGAGTTGGATATCT,N,France,2016-S630,Nose,Female,White,95,Indoors,Summer,Less24,<24,30.1,Class I Obesity,Natural,2016-S630-L3
+WCME_1456,Nose,ACTACGACTAGCGAGT,N,France,2016-S631,Nose,Female,White,65,Hospital,Summer,Less24,<24,23.9,Normal Weight,Natural,2016-S631-L3
+WCME_1462,Nose,ACGCTACTCTGCGTGT,N,France,2016-S632,Nose,Female,White,85,Hospital,Summer,Less24,<24,31.5,Class I Obesity,Natural,2016-S632-L3
+WCME_1467,Nose,TAGTCTCCATCGTACG,N,France,2016-S633,Nose,Female,White,81,Indoors,Summer,More73,72-96,26.6,Overweight,Natural,2016-S633-L3
+WCME_1473,Nose,ACGCTACTATCGTACG,N,France,2016-S634,Nose,Male,White,71,Hospital,Summer,25-48,24-36,22.9,Normal Weight,Natural,2016-S634-L3
+WCME_1479,Nose,GTCTGCTAATCGTACG,N,France,2016-S635,Nose,Male,White,65,Hospital,Summer,25-48,24-36,23.9,Normal Weight,Natural,2016-S635-L3
+WCME_1490,Nose,GTCTATGAATCGTACG,N,France,2016-S637,Nose,Female,White,90,Hospital,Summer,25-48,24-48,17.6,Underweight,Natural,2016-S637-L3
+WCME_1496,Nose,ACGCTACTTCATCGAG,N,France,2016-S638,Nose,Male,White,86,Hospital,Summer,25-48,24-48,22.5,Normal Weight,Natural,2016-S638-L3
+WCME_1501,Nose,CGAGAGTTCTACTATA,N,France,2016-S639,Nose,Male,White,84,Indoors,Autumn,25-48,24-48,20.5,Normal Weight,Natural,2016-S639-L3
+WCME_1511,Nose,CGAGAGTTTAGCGAGT,N,France,2016-S641,Nose,Male,White,77,Hospital,Autumn,Less24,<24,29.2,Overweight,Natural,2016-S641-L3
+WCME_1520,Nose,GACATAGTTAGCGAGT,N,France,2016-S643,Nose,Female,White,86,Indoors,Autumn,25-48,24-48,22.2,Normal Weight,Natural,2016-S643-L3
+WCME_1525,Nose,ACGCTACTTAGCGAGT,N,France,2016-S644,Nose,Female,White,94,Hospital,Autumn,25-48,24-48,25,Overweight,Natural,2016-S644-L3
+WCME_1531,Nose,CTGCGTAGACTATCTG,N,France,2016-S645,Nose,Female,White,94,Indoors,Autumn,25-48,24-36,22.9,Normal Weight,Natural,2016-S645-L3
+WCME_1536,Nose,ACGCTACTGACACCGT,N,France,2016-S646,Nose,Female,White,80,Indoors,Autumn,25-48,24-36,27.5,Overweight,Natural,2016-S646-L3
+WCME_1542,Nose,ACTCACTGTAGCGAGT,N,France,2016-S647,Nose,Female,White,89,Hospital,Autumn,25-48,24-36,26.2,Overweight,Accident,2016-S647-L3
+WCME_1546,Nose,ACTCACTGGACACCGT,N,France,2016-S648,Nose,Male,White,89,Hospital,Autumn,Less24,<24,28.1,Overweight,Natural,2016-S648-L3
+WCME_1551,Nose,GACATAGTGATCGTGT,N,France,2016-S649,Nose,Female,White,78,Hospital,Autumn,25-48,24-36,21.5,Normal Weight,Natural,2016-S649-L3
+WCME_1556,Nose,CTGCGTAGTCATCGAG,N,France,2016-S650,Nose,Female,White,84,Indoors,Winter,25-48,36-48,17.3,Underweight,Natural,2016-S650-L3
+WCME_1566,Nose,ACTACGACATCGTACG,N,France,2016-S652,Nose,Female,White,91,Hospital,Winter,25-48,24-36,16.6,Underweight,Natural,2016-S652-L3
+WCME_1572,Nose,CGAGAGTTCGTGAGTG,N,France,2016-S653,Nose,Female,White,80,Indoors,Winter,25-48,24-36,26.1,Overweight,Natural,2016-S653-L3
+WCME_163,Nose,CGAGAGTTACTATCTG,N,USA,2014-S36,Nose,Female,White,40,Indoors,Spring,Less48,Less24,20.9,Normal Weight,Accident,WCME_163
+WCME_175,Nose,GACATAGTACGTCTCG,N,USA,2014-S38,Nose,Male,Black,61,Indoors,Spring,More48,Great73,17.2,Underweight,Natural,WCME_175
+WCME_187,Nose,CGAGCGACACTATCTG,N,USA,2014-S40,Nose,Female,White,44,Indoors,Spring,Less48,Less24,44.1,Morbid Obesity,Natural,WCME_187
+WCME_201,Nose,CGAGAGTTGGATATCT,N,USA,2014-S42,Nose,Male,White,34,Indoors,Spring,Less48,25-48,36.4,Severe Obesity,Accident,WCME_201
+WCME_207,Nose,TGAGTACGGACACCGT,N,USA,2014-S43,Nose,Female,White,20,Indoors,Spring,Less48,25-48,25.2,Overweight,Accident,WCME_207
+WCME_214,Nose,CTGCGTAGTCATCGAG,N,USA,2014-S44,Nose,Male,White,53,Indoors,Spring,More48,49-72,35,Severe Obesity,Accident,WCME_214
+WCME_22,Nose,GCGTATACCTGCGTGT,N,USA,2014-S5,Nose,Male,Black,22,Outdoors,Spring,Less48,25-48,23.2,Normal Weight,Homicide,WCME_22
+WCME_221,Nose,CGAGAGTTGACACCGT,N,USA,2014-S45,Nose,Male,Black,41,Indoors,Spring,Less48,25-48,47.1,Morbid Obesity,Natural,WCME_221
+WCME_225,Nose,CTCGACTTCGTTACTA,N,USA,2014-S46,Nose,Female,Black,66,Indoors,Spring,Less48,Less24,23.5,Normal Weight,Natural,WCME_225
+WCME_227,Nose,CTCGACTTTACGAGAC,N,USA,2014-S55,Nose,Male,White,48,Indoors,Spring,Less48,25-48,29,Overweight,Natural,WCME_227
+WCME_230,Nose,CTCGACTTGATCGTGT,N,USA,2014-S57,Nose,Female,Black,50,Indoors,Spring,More48,49-72,24.8,Normal Weight,Accident,WCME_230
+WCME_257,Nose,GATCTACGCGTTACTA,N,USA,2014-S56,Nose,Female,Black,60,Indoors,Spring,Less48,25-48,21.5,Normal Weight,Natural,WCME_257
+WCME_268,Nose,GTAACGAGACGTCTCG,N,USA,2014-S52,Nose,Male,Black,62,Indoors,Spring,More48,Great73,23.6,Normal Weight,Natural,WCME_268
+WCME_27,Nose,TAGCAGCTAGAGTCAC,N,USA,2014-S6,Nose,Male,White,30,Indoors,Spring,Less48,25-48,32.4,Obese,Suicide,WCME_27
+WCME_286,Nose,TAGCAGCTGATCGTGT,N,USA,2014-S59,Nose,Female,White,58,Indoors,Spring,Less48,Less24,29.8,Overweight,Suicide,WCME_286
+WCME_292,Nose,GATCTACGTCATCGAG,N,USA,2014-S60,Nose,Female,White,50,Indoors,Spring,Less48,Less24,22,Normal Weight,Accident,WCME_292
+WCME_3,Nose,TGCTCGTACGTGAGTG,N,USA,2014-S1,Nose,Female,White,70,Indoors,Spring,Less48,25-48,14.9,Underweight,Natural,WCME_3
+WCME_304,Nose,TCTCTATGTACGAGAC,N,USA,2014-S71,Nose,Female,Black,19,Indoors,Summer,Less48,25-48,22.3,Normal Weight,Accident,WCME_304
+WCME_310,Nose,GTAACGAGTAGCGAGT,N,USA,2014-S74,Nose,Male,Black,53,Outdoors,Summer,Less48,25-48,32.4,Obese,Accident,WCME_310
+WCME_316,Nose,TGCTCGTAACGTCTCG,N,USA,2014-S75,Nose,Male,Black,65,Outdoors,Summer,Less48,Less24,22.2,Normal Weight,Homicide,WCME_316
+WCME_322,Nose,GATCTACGACTATCTG,N,USA,2014-S76,Nose,Male,Black,68,Outdoors,Summer,Less48,Less24,32,Obese,Natural,WCME_322
+WCME_335,Nose,ATAGTACCCGTTACTA,N,USA,2014-S79,Nose,Male,Black,32,Vehicular,Summer,Less48,Less24,28.9,Overweight,Homicide,WCME_335
+WCME_34,Nose,TGCTCGTACTGCGTGT,N,USA,2014-S7,Nose,Male,White,41,Indoors,Spring,Less48,25-48,27,Overweight,Accident,WCME_34
+WCME_341,Nose,GTAACGAGAGAGTCAC,N,USA,2014-S80,Nose,Female,White,50,Indoors,Summer,Less48,25-48,15.8,Underweight,Natural,WCME_341
+WCME_347,Nose,CGAGAGTTTAGCGAGT,N,USA,2014-S82,Nose,Female,White,42,Indoors,Summer,Less48,25-48,15.6,Underweight,Suicide,WCME_347
+WCME_354,Nose,CGAGAGTTATCGTACG,N,USA,2014-S83,Nose,Male,White,24,Outdoors,Summer,Less48,25-48,26.7,Overweight,Accident,WCME_354
+WCME_361,Nose,CGAGAGTTCTGCGTGT,N,USA,2014-S84,Nose,Male,Black,41,Indoors,Summer,Less48,25-48,37.2,Severe Obesity,Accident,WCME_361
+WCME_375,Nose,TCTCTATGGACACCGT,N,USA,2014-S85,Nose,Male,Black,24,Outdoors,Summer,Less48,Less24,28.1,Overweight,Homicide,WCME_375
+WCME_382,Nose,CGAAGTATGACACCGT,N,USA,2014-S88,Nose,Male,Black,43,Indoors,Summer,Less48,Less24,25,Overweight,Homicide,WCME_382
+WCME_388,Nose,ATAGTACCGGATATCT,N,USA,2014-S91,Nose,Male,White,31,Indoors,Summer,Less48,25-48,28.5,Overweight,Accident,WCME_388
+WCME_395,Nose,AACGCTGACGTGAGTG,N,USA,2014-S92,Nose,Male,White,40,Indoors,Summer,Less48,25-48,39.1,Severe Obesity,Accident,WCME_395
+WCME_402,Nose,CGTAGCGATAGCGAGT,N,USA,2014-S106,Nose,Female,White,24,Indoors,Summer,Less48,25-48,33.1,Obese,Accident,WCME_402
+WCME_409,Nose,GTAACGAGGACACCGT,N,USA,2014-S110,Nose,Female,White,61,Indoors,Summer,Less48,25-48,40.2,Morbid Obesity,Accident,WCME_409
+WCME_41,Nose,GTAACGAGTAGCGAGT,N,USA,2014-S8,Nose,Female,White,40,Indoors,Spring,Less48,Less24,51.6,Super Obese,Accident,WCME_41
+WCME_415,Nose,CGAAGTATCTGCGTGT,N,USA,2014-S111,Nose,Female,Black,24,Outdoors,Summer,Less48,Less24,unknown,Unknown,Homicide,WCME_415
+WCME_421,Nose,CGAAGTATCTACTATA,N,USA,2014-S114,Nose,Male,Black,61,Indoors,Summer,More48,Great73,19.2,Normal Weight,Accident,WCME_421
+WCME_427,Nose,TAGCAGCTACTATCTG,N,USA,2014-S116,Nose,Female,Black,50,Indoors,Summer,More48,Great73,14.8,Underweight,Natural,WCME_427
+WCME_434,Nose,TAGCAGCTCTACTATA,N,USA,2014-S118,Nose,Female,White,28,Indoors,Summer,Less48,Less24,24,Normal Weight,Accident,WCME_434
+WCME_442,Nose,TAGCAGCTTACGAGAC,N,USA,2014-S119,Nose,Female,White,42,Indoors,Summer,Less48,25-48,35.3,Severe Obesity,Natural,WCME_442
+WCME_456,Nose,TCTCTATGTCATCGAG,N,USA,2014-S132,Nose,Male,White,65,Indoors,Summer,Less48,25-48,27.6,Overweight,Accident,WCME_456
+WCME_463,Nose,GTAACGAGACTATCTG,N,USA,2014-S140,Nose,Male,Black,55,Indoors,Summer,Less48,25-48,18.4,Underweight,Natural,WCME_463
+WCME_469,Nose,TAGCAGCTATCGTACG,N,USA,2014-S141,Nose,Female,White,27,Indoors,Summer,Less48,25-48,26,Overweight,Accident,WCME_469
+WCME_476,Nose,GATCTACGATCGTACG,N,USA,2014-S143,Nose,Male,Black,66,Vehicular,Summer,Less48,25-48,23.5,Normal Weight,Accident,WCME_476
+WCME_48,Nose,ATAGTACCTCATCGAG,N,USA,2014-S9,Nose,Female,White,49,Outdoors,Spring,Less48,25-48,26.8,Overweight,Homicide,WCME_48
+WCME_483,Nose,CTCGACTTTAGCGAGT,N,USA,2014-S146,Nose,Male,Black,45,Indoors,Summer,Less48,Less24,48.1,Morbid Obesity,Natural,WCME_483
+WCME_490,Nose,ACGTGCGCCTACTATA,N,USA,2014-S147,Nose,Male,White,33,Indoors,Summer,Less48,25-48,27.5,Overweight,Accident,WCME_490
+WCME_496,Nose,ACGTGCGCTACGAGAC,N,USA,2014-S300,Nose,Female,Black,30,Indoors,Autumn,Less48,25-48,27.6,Overweight,Homicide,WCME_496
+WCME_502,Nose,GTAACGAGTAGCGAGT,N,USA,2014-S347,Nose,Male,White,40,Indoors,Autumn,More48,Great73,24.7,Normal Weight,Accident,WCME_502
+WCME_509,Nose,ATAGTACCTACGAGAC,N,USA,2014-S348,Nose,Female,Black,57,Indoors,Autumn,Less48,25-48,22.1,Normal Weight,Natural,WCME_509
+WCME_513,Nose,ATAGTACCATCGTACG,N,USA,2015-S1,Nose,Male,Black,22,Outdoors,Spring,More48,Great73,18.1,Underweight,Homicide,WCME_513
+WCME_521,Nose,GCGTATACTACGAGAC,N,USA,2015-S13,Nose,Male,White,36,Indoors,Winter,Less48,25-48,20.5,Normal Weight,Accident,WCME_521
+WCME_529,Nose,TGCTCGTACTACTATA,N,USA,2015-S14,Nose,Female,White,27,Indoors,Winter,More48,49-72,20.4,Normal Weight,Accident,WCME_529
+WCME_537,Nose,TGCTCGTAGATCGTGT,N,USA,2015-S15,Nose,Male,White,49,Indoors,Winter,Less48,Less24,39.6,Severe Obesity,Natural,WCME_537
+WCME_545,Nose,ACGTGCGCGGATATCT,N,USA,2015-S17,Nose,Male,White,20,Indoors,Spring,Less48,Less24,35.9,Severe Obesity,Accident,WCME_545
+WCME_55,Nose,TGCTCGTATAGCGAGT,N,USA,2014-S10,Nose,Male,Black,51,Indoors,Spring,Less48,25-48,27.5,Overweight,Natural,WCME_55
+WCME_553,Nose,CGTAGCGAAGAGTCAC,N,USA,2015-S20,Nose,Male,White,34,Indoors,Spring,Less48,25-48,44.9,Morbid Obesity,Accident,WCME_553
+WCME_560,Nose,TAGCAGCTGATCGTGT,N,USA,2015-S23,Nose,Male,White,33,Indoors,Spring,Less48,Less24,27.3,Overweight,Accident,WCME_560
+WCME_568,Nose,TCTCTATGGATCGTGT,N,USA,2015-S25,Nose,Male,Black,21,Vehicular,Spring,Less48,Less24,29.8,Overweight,Homicide,WCME_568
+WCME_575,Nose,TGCTCGTATAGCGAGT,N,USA,2015-S27,Nose,Male,Black,80,Hospital,Spring,Less48,25-48,29.2,Overweight,Natural,WCME_575
+WCME_598,Nose,CTCGACTTTAGCGAGT,N,USA,2015-S34,Nose,Female,Black,44,Hospital,Spring,More48,49-72,30.6,Obese,Accident,WCME_598
+WCME_61,Nose,CTCGACTTAGAGTCAC,N,USA,2014-S12,Nose,Male,White,42,Indoors,Spring,Less48,Less24,41.1,Morbid Obesity,Accident,WCME_61
+WCME_612,Nose,TCTCTATGTAGCGAGT,N,USA,2015-S39,Nose,Female,White,31,Hospital,Spring,Less48,25-48,30.1,Obese,Accident,WCME_612
+WCME_638,Nose,CTCGACTTGGATATCT,N,USA,2015-S44,Nose,Male,White,31,Indoors,Spring,Less48,25-48,31,Obese,Accident,WCME_638
+WCME_646,Nose,GCGTATACACTATCTG,N,USA,2015-S48,Nose,Male,Black,38,Indoors,Spring,Less48,Less24,17.7,Underweight,Accident,WCME_646
+WCME_654,Nose,CGAAGTATGGATATCT,N,USA,2015-S49,Nose,Female,Black,47,Outdoors,Spring,Less48,Less24,31.6,Obese,Accident,WCME_654
+WCME_662,Nose,TAGCAGCTCTGCGTGT,N,USA,2015-S51,Nose,Male,Black,25,Indoors,Spring,Less48,Less24,35.2,Severe Obesity,Homicide,WCME_662
+WCME_670,Nose,GATCTACGCTGCGTGT,N,USA,2015-S57,Nose,Male,Black,49,Indoors,Spring,Less48,25-48,33.8,Obese,Accident,WCME_670
+WCME_68,Nose,ACGTGCGCCGTGAGTG,N,USA,2014-S13,Nose,Male,White,43,Indoors,Spring,Less48,Less24,27.4,Overweight,Natural,WCME_68
+WCME_685,Nose,GCGTATACGACACCGT,N,USA,2015-S63,Nose,Male,White,42,Indoors,Spring,More48,49-72,29.4,Overweight,Accident,WCME_685
+WCME_693,Nose,GATCTACGTCATCGAG,N,USA,2015-S65,Nose,Male,White,62,Hospital,Spring,Less48,25-48,32.1,Obese,Natural,WCME_693
+WCME_701,Nose,GTAACGAGTCATCGAG,N,USA,2015-S67,Nose,Male,Black,26,Hospital,Spring,Less48,25-48,27,Overweight,Homicide,WCME_701
+WCME_708,Nose,CGAAGTATTCGACGAG,N,USA,2015-S70,Nose,Male,Black,88,Indoors,Spring,Less48,25-48,16.8,Underweight,Natural,WCME_708
+WCME_716,Nose,TGCTCGTAGACACCGT,N,USA,2015-S72,Nose,Male,White,79,Hospital,Winter,Less48,25-48,25.2,Overweight,Accident,WCME_716
+WCME_724,Nose,GATCTACGACTATCTG,N,USA,2015-S74,Nose,Male,Black,34,Hospital,Winter,Less48,25-48,33.5,Obese,Homicide,WCME_724
+WCME_740,Nose,CGTAGCGAGGATATCT,N,USA,2015-S78,Nose,Female,White,44,Indoors,Spring,More48,49-72,32.1,Obese,Accident,WCME_740
+WCME_747,Nose,GACATAGTTAGCGAGT,N,USA,2015-S79,Nose,Male,White,28,Indoors,Spring,Less48,Less24,21.7,Normal Weight,Accident,WCME_747
+WCME_755,Nose,ACTCACTGCTGCGTGT,N,USA,2015-S82,Nose,Male,White,49,Indoors,Spring,More48,Great73,30.8,Obese,Accident,WCME_755
+WCME_763,Nose,GTCTATGAGGATATCT,N,USA,2015-S86,Nose,Male,Black,55,Vehicular,Spring,More48,49-72,24.7,Normal Weight,Natural,WCME_763
+WCME_771,Nose,TAGTCTCCGGATATCT,N,USA,2015-S88,Nose,Female,White,24,Indoors,Spring,Less48,Less24,43.9,Morbid Obesity,Accident,WCME_771
+WCME_778,Nose,CGAGCGACTAGCGAGT,N,USA,2015-S89,Nose,Male,Black,70,Outdoors,Spring,Less48,Less24,21.5,Normal Weight,Accident,WCME_778
+WCME_786,Nose,CGAGCGACTCATCGAG,N,USA,2015-S92,Nose,Female,Black,24,Hospital,Spring,Less48,Less24,27,Overweight,Natural,WCME_786
+WCME_794,Nose,GTCTGCTAGACACCGT,N,USA,2015-S94,Nose,Male,Black,53,Indoors,Spring,Less48,Less24,27.5,Overweight,Accident,WCME_794
+WCME_802,Nose,ACTCACTGCGTGAGTG,N,USA,2015-S96,Nose,Male,White,46,Indoors,Spring,Less48,Less24,27.5,Overweight,Accident,WCME_802
+WCME_810,Nose,CGAGAGTTACGTCTCG,N,USA,2015-S97,Nose,Female,White,36,Indoors,Spring,Less48,25-48,25.8,Overweight,Accident,WCME_810
+WCME_818,Nose,TAGTCTCCATCGTACG,N,USA,2015-S98,Nose,Male,White,39,Indoors,Spring,Less48,25-48,28.7,Overweight,Accident,WCME_818
+WCME_826,Nose,TGAGTACGGGATATCT,N,USA,2015-S99,Nose,Female,Black,61,Indoors,Spring,More48,Great73,44.3,Morbid Obesity,Natural,WCME_826
+WCME_833,Nose,TGAGTACGCGTGAGTG,N,USA,2015-S141,Nose,Male,Black,30,Indoors,Spring,Less48,25-48,21.6,Normal Weight,Homicide,WCME_833
+WCME_841,Nose,ACTCACTGGACACCGT,N,USA,2015-S176,Nose,Male,Black,43,Indoors,Spring,More48,49-72,33.4,Obese,Homicide,WCME_841
+WCME_856,Nose,ACGCTACTTACGAGAC,N,USA,2015-S193,Nose,Male,Black,26,Hospital,Spring,Less48,25-48,22.7,Normal Weight,Homicide,WCME_856
+WCME_863,Nose,GTCTATGACTGCGTGT,N,USA,2015-S194,Nose,Male,Black,23,Hospital,Spring,Less48,25-48,30,Obese,Accident,WCME_863
+WCME_871,Nose,GTCTGCTACGTGAGTG,N,USA,2015-S196,Nose,Female,Black,27,Vehicular,Spring,Less48,Less24,unknown,Unknown,Accident,WCME_871
+WCME_879,Nose,GTCTGCTAGGATATCT,N,USA,2015-S197,Nose,Male,Black,20,Hospital,Spring,Less48,25-48,43.9,Morbid Obesity,Homicide,WCME_879
+WCME_88,Nose,TAGCAGCTGTCAGATA,N,USA,2014-S19,Nose,Male,Black,28,Outdoors,Spring,Less48,Less24,24,Normal Weight,Homicide,WCME_88
+WCME_887,Nose,CGAGCGACAGAGTCAC,N,USA,2015-S203,Nose,Male,Black,24,Vehicular,Spring,Less48,Less24,unknown,Unknown,Homicide,WCME_887
+WCME_895,Nose,TAGTCTCCTAGCGAGT,N,USA,2015-S204,Nose,Female,White,35,Indoors,Spring,Less48,Less24,36.6,Severe Obesity,Accident,WCME_895
+WCME_9,Nose,TCTCTATGGTCAGATA,N,USA,2014-S2,Nose,Female,White,42,Indoors,Spring,Less48,25-48,45.8,Morbid Obesity,Natural,WCME_9
+WCME_910,Nose,GTCTATGAACTATCTG,N,USA,2015-S209,Nose,Male,White,20,Indoors,Spring,Less48,Less24,21.9,Normal Weight,Accident,WCME_910
+WCME_918,Nose,CGAGCGACTCGACGAG,N,USA,2015-S213,Nose,Male,White,36,Indoors,Spring,Less48,Less24,31,Obese,Accident,WCME_918
+WCME_928,Nose,CGAGCGACGGATATCT,N,USA,2014-S94,Nose,Female,Black,26,Indoors,Summer,Less48,25-48,35.6,Severe Obesity,Suicide,WCME_928
+WCME_935,Nose,CGAGAGTTGGATATCT,N,USA,2014-S121,Nose,Male,White,34,Indoors,Summer,Less48,Less24,26.5,Overweight,Suicide,WCME_935
+WCME_941,Nose,CGAGAGTTCTGCGTGT,N,USA,2015-S64,Nose,Female,White,45,Indoors,Spring,More48,49-72,31.8,Obese,Suicide,WCME_941
+WCME_946,Nose,GACATAGTATCGTACG,N,USA,2015-S180,Nose,Male,White,60,Outdoors,Spring,Less48,Less24,29,Overweight,Homicide,WCME_946
+WCME_950,Nose,GACATAGTTCATCGAG,N,USA,2015-S512,Nose,Male,White,51,Indoors,Winter,Less48,Less24,24.6,Normal Weight,Natural,WCME_950
+WCME_953,Nose,GACATAGTGACACCGT,N,USA,2015-S579,Nose,Male,White,31,Hospital,Winter,Less48,Less24,33.5,Obese,Suicide,WCME_953
+WCME_960,Nose,ACGCTACTGGATATCT,N,USA,2015-S484,Nose,Female,Black,43,Indoors,Summer,Less48,Less24,26.4,Overweight,Homicide,WCME_960
+WCME_964,Nose,ACTCACTGTAGCGAGT,N,USA,2015-S570,Nose,Female,Black,20,Outdoors,Winter,Less48,Less24,26.1,Overweight,Accident,WCME_964
+WCME_975,Nose,TGAGTACGCGTGAGTG,N,USA,2015-S577,Nose,Male,Black,37,Hospital,Winter,Less48,Less24,28.4,Overweight,Homicide,WCME_975
+WCME_976,Nose,TGAGTACGGGATATCT,N,USA,2015-S47,Nose,Female,Black,39,Indoors,Spring,Less48,25-48,39.8,Severe Obesity,Suicide,WCME_976
+WCME_979,Nose,CTGCGTAGACTATCTG,N,USA,2015-S496,Nose,Male,White,56,Indoors,Summer,Less48,Less24,36.9,Severe Obesity,Accident,WCME_979
+WCME_980,Nose,CTGCGTAGTAGCGAGT,N,USA,2015-S553,Nose,Male,Black,60,Indoors,Winter,More48,49-72,26.6,Overweight,Natural,WCME_980
+WCME_983,Nose,CTGCGTAGCGTGAGTG,N,USA,2015-S68,Nose,Female,Black,48,Hospital,Spring,Less48,Less24,25.4,Overweight,Accident,WCME_983
+WCME_985,Nose,CTGCGTAGGACACCGT,N,USA,2015-S587,Nose,Female,Black,56,Hospital,Winter,Less48,Less24,16.5,Underweight,Natural,WCME_985
+WCME_987,Nose,TAGTCTCCACTATCTG,N,USA,2015-S442,Nose,Female,White,56,Outdoors,Winter,Less48,Less24,29.7,Overweight,Homicide,WCME_987
+WCME_995,Nose,CGAGCGACACTATCTG,N,USA,2015-S219,Nose,Female,White,54,Indoors,Spring,Less48,Less24,32.8,Obese,Natural,WCME_995
+WCME_996,Nose,CGAGCGACTAGCGAGT,N,USA,2015-S523,Nose,Female,Black,35,Indoors,Winter,Less48,Less24,35.8,Severe Obesity,Accident,WCME_996
+WCME_998,Nose,CGAGCGACTCATCGAG,N,USA,2015-S594,Nose,Female,Black,39,Hospital,Winter,Less48,Less24,34.7,Obese,Accident,WCME_998
+AUT1-L5,Rectum,CTCGACTTATATACAC,N,Austria,AUSTRIA-01,Rectum,Male,Central.European,76,Hospital,Autumn,Less24,6,22.8,Normal Weight,Natural,WCME_1578
+AUT10-L5,Rectum,GTCTATGACTAGAGCT,N,Austria,AUSTRIA-10,Rectum,Male,North.African,27,Indoors,Autumn,Less24,19,18.5,Normal Weight,Accident,WCME_1605
+AUT11-L5,Rectum,TAGCAGCTCTAGAGCT,N,Austria,AUSTRIA-11,Rectum,Male,Central.European,83,Hospital,Autumn,More73,85,26.4,Overweight,Natural,WCME_1608
+AUT12-L5,Rectum,CGAGAGTTCTAGAGCT,N,Austria,AUSTRIA-12,Rectum,Male,Central.European,84,Hospital,Autumn,Less24,8,30.4,Class I Obesity,Natural,WCME_1611
+AUT13-L5,Rectum,CGAAGTATTAGTGTAG,N,Austria,AUSTRIA-13,Rectum,Male,Central.European,52,Indoors,Autumn,49-72,64,25.6,Overweight,Natural,WCME_1614
+AUT14-L5,Rectum,TAGTCTCCTAGTGTAG,N,Austria,AUSTRIA-14,Rectum,Male,Central.European,36,Indoors,Autumn,Less24,2,27.3,Overweight,Natural,WCME_1617
+AUT16-L5,Rectum,TATAGCGAGACACTGA,N,Austria,AUSTRIA-16,Rectum,Male,Central.European,79,Indoors,Autumn,49-72,54,20.5,Normal Weight,Natural,WCME_1622
+AUT17-L5,Rectum,GATCTACGTGCGTACG,N,Austria,AUSTRIA-17,Rectum,Male,Central.European,45,Outdoor,Autumn,49-72,56,23.7,Normal Weight,Accident,WCME_1625
+AUT18-L5,Rectum,GACATAGTCTAGAGCT,N,Austria,AUSTRIA-18,Rectum,Male,Indian,53,Hospital,Autumn,Less24,14,18.7,Normal Weight,Accident,WCME_1628
+AUT19-L5,Rectum,GATCTACGCTAGAGCT,N,Austria,AUSTRIA-19,Rectum,Male,Central.European,85,Indoors,Autumn,49-72,54,26.6,Overweight,Natural,WCME_1631
+AUT2-L5,Rectum,GATCTACGATATACAC,N,Austria,AUSTRIA-02,Rectum,Male,Central.European,75,Hospital,Autumn,Less24,23,24.5,Normal Weight,Natural,WCME_1581
+AUT20-L5,Rectum,GTCTGCTAGACACTGA,N,Austria,AUSTRIA-20,Rectum,Male,Central.European,36,Indoors,Autumn,25-48,29,25.1,Overweight,Natural,WCME_1634
+AUT21-L5,Rectum,GTCTATGAATATACAC,N,Austria,AUSTRIA-21,Rectum,Female,Central.European,91,Outdoor,Autumn,Less24,17,25.5,Overweight,Natural,WCME_1637
+AUT22-L5,Rectum,ACGTGCGCTAGTGTAG,N,Austria,AUSTRIA-22,Rectum,Male,Central.European,18,Indoors,Autumn,25-48,30,25.4,Overweight,Suicide,WCME_1640
+AUT23-L5,Rectum,TGAGTACGCGTCGCTA,N,Austria,AUSTRIA-23,Rectum,Female,Central.European,82,Indoors,Autumn,More73,99,20,Normal Weight,Natural,WCME_1643
+AUT24-L5,Rectum,GTCTATGACGTCGCTA,N,Austria,AUSTRIA-24,Rectum,Female,Central.European,84,Outdoor,Autumn,25-48,27,22.8,Normal Weight,Accident,WCME_1646
+AUT25-L5,Rectum,GTCTGCTAACGACGTG,N,Austria,AUSTRIA-25,Rectum,Female,Central.European,52,Indoors,Autumn,25-48,29,18.8,Normal Weight,Suicide,WCME_1649
+AUT26-L5,Rectum,AACGCTGAGACACTGA,N,Austria,AUSTRIA-26,Rectum,Male,Central.European,64,Indoors,Autumn,Less24,12,30.8,Class I Obesity,Natural,WCME_1652
+AUT27-L5,Rectum,CTCGACTTTGCGTACG,N,Austria,AUSTRIA-27,Rectum,Male,Central.European,37,Indoors,Autumn,More73,100,24.4,Normal Weight,Accident,WCME_1655
+AUT28-L5,Rectum,TGAGTACGGCTCTAGT,N,Austria,AUSTRIA-28,Rectum,Male,Central.European,66,Indoors,Autumn,Less24,23,50.8,Class III Obesity,Natural,WCME_1658
+AUT29-L5,Rectum,TAGCAGCTTAGTGTAG,N,Austria,AUSTRIA-29,Rectum,Male,Central.European,60,Indoors,Autumn,49-72,57,26.3,Overweight,Natural,WCME_1661
+AUT3-L5,Rectum,CTGCGTAGGCTCTAGT,N,Austria,AUSTRIA-03,Rectum,Male,Central.European,49,Outdoor,Autumn,Less24,1,30.1,Class I Obesity,Accident,WCME_1584
+AUT30-L5,Rectum,ACTACGACATATACAC,N,Austria,AUSTRIA-30,Rectum,Male,Central.African,42,Outdoor,Autumn,Less24,8,29.5,Overweight,Natural,WCME_1664
+AUT4-L5,Rectum,CGTAGCGATGCGTACG,N,Austria,AUSTRIA-04,Rectum,Female,Turkish,63,Vehicle,Autumn,Less24,19,18.4,Underweight,Accident,WCME_1587
+AUT5-L5,Rectum,GCGTATACACGACGTG,N,Austria,AUSTRIA-05,Rectum,Female,Central.European,50,Vehicle,Autumn,49-72,68,26.3,Overweight,Accident,WCME_1590
+AUT6-L5,Rectum,GTCTATGATAGTGTAG,N,Austria,AUSTRIA-06,Rectum,Male,Central.European,54,Indoors,Autumn,25-48,27,29.6,Overweight,Natural,WCME_1593
+AUT7-L5,Rectum,CGAAGTATTGCGTACG,N,Austria,AUSTRIA-07,Rectum,Female,Central.European,85,Indoors,Autumn,More73,206,31.6,Class I Obesity,Natural,WCME_1596
+AUT8-L5,Rectum,GTCTATGATGCGTACG,N,Austria,AUSTRIA-08,Rectum,Male,Central.European,54,Indoors,Autumn,Less48,19-40,23.1,Normal Weight,Accident,WCME_1599
+AUT9-L5,Rectum,ACGCTACTCGTCGCTA,N,Austria,AUSTRIA-09,Rectum,Male,Central.European,55,Hospital,Autumn,Less24,13,28.4,Overweight,Accident,WCME_1602
+WCME_1,Rectum,GCGTATACATCGTACG,N,USA,2014-S1,Rectum,Female,White,70,Indoors,Spring,Less48,25-48,14.9,Underweight,Natural,WCME_1
+WCME_100,Rectum,ATAGTACCCTGCGTGT,N,USA,2014-S21,Rectum,Male,Black,50,Indoors,Spring,Less48,25-48,19.1,Normal Weight,Natural,WCME_100
+WCME_1013,Rectum,GTCTGCTACTGCGTGT,N,USA,2015-S201,Rectum,Female,White,42,Indoors,Spring,Less48,Less24,22.5,Normal Weight,Suicide,WCME_1013
+WCME_1015,Rectum,GTCTGCTACGTGAGTG,N,USA,2015-S514,Rectum,Female,White,18,Hospital,Winter,Less48,Less24,22,Normal Weight,Accident,WCME_1015
+WCME_1016,Rectum,GTCTGCTAGGATATCT,N,USA,2015-S553,Rectum,Male,Black,60,Indoors,Winter,More48,49-72,26.6,Overweight,Natural,WCME_1016
+WCME_1018,Rectum,GTCTATGAATCGTACG,N,USA,2015-S156,Rectum,Female,White,41,Indoors,Summer,Less48,25-48,18.6,Normal Weight,Suicide,WCME_1018
+WCME_1028,Rectum,TATAGCGATAGCGAGT,N,USA,2015-S184,Rectum,Male,Black,53,Indoors,Spring,More48,49-72,27.8,Overweight,Natural,WCME_1028
+WCME_1030,Rectum,TATAGCGATCATCGAG,N,USA,2015-S579,Rectum,Male,White,31,Hospital,Winter,Less48,Less24,33.5,Obese,Suicide,WCME_1030
+WCME_1055,Rectum,ACGCTACTTCGACGAG,N,USA,2015-S68,Rectum,Female,Black,48,Hospital,Spring,Less48,Less24,25.4,Overweight,Accident,WCME_1055
+WCME_1057,Rectum,ACGCTACTGTCAGATA,N,USA,2015-S568,Rectum,Male,White,53,Indoors,Winter,Less48,25-48,25.1,Overweight,Natural,WCME_1057
+WCME_1062,Rectum,ACTCACTGACGTCTCG,N,USA,2015-S496,Rectum,Male,White,56,Indoors,Summer,Less48,Less24,36.9,Severe Obesity,Accident,WCME_1062
+WCME_107,Rectum,GATCTACGCGTTACTA,N,USA,2014-S22,Rectum,Male,White,55,Indoors,Spring,Less48,25-48,26.9,Overweight,Natural,WCME_107
+WCME_1070,Rectum,TGAGTACGACGTCTCG,N,USA,2015-S47,Rectum,Female,Black,39,Indoors,Spring,Less48,25-48,39.8,Severe Obesity,Suicide,WCME_1070
+WCME_1074,Rectum,CTGCGTAGCTACTATA,N,USA,2015-S180,Rectum,Male,White,60,Outdoors,Spring,Less48,Less24,29,Overweight,Homicide,WCME_1074
+WCME_1079,Rectum,CTGCGTAGTCGACGAG,N,USA,2015-S598,Rectum,Female,White,21,Vehicular,Winter,Less48,Less24,25.9,Overweight,Suicide,WCME_1079
+WCME_1082,Rectum,TAGTCTCCCTACTATA,N,USA,2015-S157,Rectum,Male,White,59,Indoors,Summer,More48,Great73,31.7,Obese,Natural,WCME_1082
+WCME_1084,Rectum,TAGTCTCCAGAGTCAC,N,USA,2015-S425,Rectum,Male,White,36,Indoors,Autumn,Less48,Less24,31.5,Obese,Suicide,WCME_1084
+WCME_1086,Rectum,TAGTCTCCACGTCTCG,N,USA,2015-S378,Rectum,Male,White,64,Indoors,Summer,Less48,Less24,29,Overweight,Suicide,WCME_1086
+WCME_1106,Rectum,GTCTGCTACTACTATA,N,USA,2015-S484,Rectum,Female,Black,43,Indoors,Summer,Less48,Less24,26.4,Overweight,Homicide,WCME_1106
+WCME_1114,Rectum,GTCTATGACTACTATA,N,USA,2015-S175,Rectum,Male,Black,18,Indoors,Summer,Less48,25-48,28.2,Overweight,Homicide,WCME_1114
+WCME_1123,Rectum,TATAGCGACGTTACTA,N,USA,2015-S185,Rectum,Female,Black,52,Indoors,Spring,Less48,25-48,37,Severe Obesity,Natural,WCME_1123
+WCME_1127,Rectum,TATAGCGATCGACGAG,N,USA,2015-S460,Rectum,Male,White,48,Indoors,Winter,Less48,Less24,24.7,Normal Weight,Homicide,WCME_1127
+WCME_114,Rectum,GTAACGAGACTATCTG,N,USA,2014-S24,Rectum,Male,Black,32,Outdoors,Spring,Less48,25-48,22.6,Normal Weight,Homicide,WCME_114
+WCME_1141,Rectum,CGAAGTATCTGCGTGT,N,USA,2015-S165,Rectum,Female,Black,53,Indoors,Spring,Less48,Less24,25.3,Overweight,Natural,WCME_1141
+WCME_1142,Rectum,CGAAGTATTCATCGAG,N,USA,2015-S527,Rectum,Female,Black,42,Hospital,Winter,Less48,Less24,45.7,Morbid Obesity,Natural,WCME_1142
+WCME_1158,Rectum,TCTCTATGTCATCGAG,N,USA,2015-S158,Rectum,Male,Black,54,Indoors,Summer,Less48,25-48,28.1,Overweight,Natural,WCME_1158
+WCME_1177,Rectum,GTAACGAGGACACCGT,N,USA,2015-S215,Rectum,Female,Black,48,Indoors,Spring,Less48,Less24,24.4,Normal Weight,Accident,WCME_1177
+WCME_1182,Rectum,ACGTGCGCTCATCGAG,N,USA,2015-S464,Rectum,Female,White,38,Vehicular,Autumn,Less48,Less24,67.7,Super Obese,Accident,WCME_1182
+WCME_120,Rectum,CTCGACTTACTATCTG,N,USA,2014-S25,Rectum,Female,White,58,Indoors,Spring,Less48,25-48,18.5,Normal Weight,Natural,WCME_120
+WCME_1205,Rectum,TGCTCGTACTGCGTGT,N,USA,2015-S8,Rectum,Female,White,55,Indoors,Spring,Less48,25-48,14,Underweight,Suicide,WCME_1205
+WCME_1220,Rectum,CGTAGCGATAGCGAGT,N,USA,2015-S31,Rectum,Female,White,61,Hospital,Spring,Less48,25-48,19.8,Normal Weight,Accident,WCME_1220
+WCME_1243,Rectum,TAGCAGCTCGTTACTA,N,USA,2015-S219,Rectum,Female,White,54,Indoors,Spring,Less48,Less24,32.8,Obese,Natural,WCME_1243
+WCME_1248,Rectum,TAGCAGCTGATCGTGT,N,USA,2015-S479,Rectum,Female,Black,42,Hospital,Autumn,Less48,Less24,24.5,Normal Weight,Accident,WCME_1248
+WCME_126,Rectum,CGAAGTATGACACCGT,N,USA,2014-S27,Rectum,Female,White,71,Indoors,Spring,Less48,Less24,unknown,Unknown,Natural,WCME_126
+WCME_1262,Rectum,GATCTACGACGTCTCG,N,USA,2015-S442,Rectum,Female,White,56,Outdoors,Winter,Less48,Less24,29.7,Overweight,Homicide,WCME_1262
+WCME_1266,Rectum,GTAACGAGCTACTATA,N,USA,2015-S494,Rectum,Male,White,52,Indoors,Summer,Less48,25-48,33.1,Obese,Natural,WCME_1266
+WCME_1272,Rectum,GTAACGAGGATCGTGT,N,USA,2015-S559,Rectum,Male,Black,33,Hospital,Winter,Less48,Less24,40.3,Morbid Obesity,Homicide,WCME_1272
+WCME_1274,Rectum,ACGTGCGCCTACTATA,N,USA,2015-S475,Rectum,Female,Black,62,Vehicular,Winter,Less48,Less24,22.9,Normal Weight,Homicide,WCME_1274
+WCME_1276,Rectum,ACGTGCGCAGAGTCAC,N,USA,2015-S340,Rectum,Male,White,55,Outdoors,Autumn,Less48,Less24,30.7,Obese,Suicide,WCME_1276
+WCME_1279,Rectum,ACGTGCGCTCGACGAG,N,USA,2015-S419,Rectum,Female,Black,26,Vehicular,Autumn,Less48,Less24,30.3,Obese,Accident,WCME_1279
+WCME_1280,Rectum,ACGTGCGCGATCGTGT,N,USA,2015-S443,Rectum,Male,White,46,Indoors,Winter,Less48,Less24,34.7,Obese,Suicide,WCME_1280
+WCME_1285,Rectum,ATAGTACCTACGAGAC,N,USA,2015-S396,Rectum,Male,Black,27,Outdoors,Autumn,Less48,Less24,21.4,Normal Weight,Homicide,WCME_1285
+WCME_1288,Rectum,ATAGTACCGATCGTGT,N,USA,2015-S370,Rectum,Female,Black,46,Indoors,Summer,Less48,25-48,25.5,Overweight,Accident,WCME_1288
+WCME_1291,Rectum,GCGTATACCGTTACTA,N,USA,2015-S582,Rectum,Female,Black,43,Hospital,Winter,Less48,Less24,19,Normal Weight,Homicide,WCME_1291
+WCME_1299,Rectum,TGCTCGTACGTTACTA,N,USA,2015-S375,Rectum,Female,White,23,Indoors,Summer,Less48,Less24,23,Normal Weight,Accident,WCME_1299
+WCME_131,Rectum,GCGTATACTCATCGAG,N,USA,2014-S28,Rectum,Female,Black,71,Outdoors,Spring,Less48,Less24,30,Obese,Accident,WCME_131
+WCME_1318,Rectum,CGTAGCGAACGTCTCG,N,USA,2015-S596,Rectum,Male,Black,26,Outdoors,Winter,Less48,Less24,36,Severe Obesity,Homicide,WCME_1318
+WCME_1319,Rectum,CGTAGCGATCGACGAG,N,USA,2015-S150,Rectum,Female,White,47,Indoors,Spring,Less48,Less24,30.7,Obese,Natural,WCME_1319
+WCME_1446,Rectum,GTCTGCTATACGAGAC,N,France,2016-S629,Rectum,Male,White,86,Indoors,Summer,Less24,<24,20.3,Normal Weight,Natural,2016-S629-L6
+WCME_1452,Rectum,GTCTGCTAGGATATCT,N,France,2016-S630,Rectum,Female,White,95,Indoors,Summer,Less24,<24,30.1,Class I Obesity,Natural,2016-S630-L6
+WCME_1458,Rectum,GTCTATGACTGCGTGT,N,France,2016-S631,Rectum,Female,White,65,Hospital,Summer,Less24,<24,23.9,Normal Weight,Natural,2016-S631-L6
+WCME_1464,Rectum,CGAGCGACTACGAGAC,N,France,2016-S632,Rectum,Female,White,85,Hospital,Summer,Less24,<24,31.5,Class I Obesity,Natural,2016-S632-L6
+WCME_1469,Rectum,GACATAGTGTCAGATA,N,France,2016-S633,Rectum,Female,White,81,Indoors,Summer,More73,72-96,26.6,Overweight,Natural,2016-S633-L6
+WCME_1475,Rectum,ACGCTACTCGTGAGTG,N,France,2016-S634,Rectum,Male,White,71,Hospital,Summer,25-48,24-36,22.9,Normal Weight,Natural,2016-S634-L6
+WCME_1481,Rectum,TGAGTACGCGTGAGTG,N,France,2016-S635,Rectum,Male,White,65,Hospital,Summer,25-48,24-36,23.9,Normal Weight,Natural,2016-S635-L6
+WCME_1492,Rectum,ACTCACTGCGTGAGTG,N,France,2016-S637,Rectum,Female,White,90,Hospital,Summer,25-48,24-48,17.6,Underweight,Natural,2016-S637-L6
+WCME_1498,Rectum,ACTACGACGGATATCT,N,France,2016-S638,Rectum,Male,White,86,Hospital,Summer,25-48,24-48,22.5,Normal Weight,Natural,2016-S638-L6
+WCME_1503,Rectum,TGAGTACGTCGACGAG,N,France,2016-S639,Rectum,Male,White,84,Indoors,Autumn,25-48,24-48,20.5,Normal Weight,Natural,2016-S639-L6
+WCME_1513,Rectum,CGAGAGTTTACGAGAC,N,France,2016-S641,Rectum,Male,White,77,Hospital,Autumn,Less24,<24,29.2,Overweight,Natural,2016-S641-L6
+WCME_1522,Rectum,TGAGTACGGACACCGT,N,France,2016-S643,Rectum,Female,White,86,Indoors,Autumn,25-48,24-48,22.2,Normal Weight,Natural,2016-S643-L6
+WCME_1527,Rectum,CGAGCGACTCATCGAG,N,France,2016-S644,Rectum,Female,White,94,Hospital,Autumn,25-48,24-48,25,Overweight,Natural,2016-S644-L6
+WCME_1533,Rectum,TGAGTACGCTGCGTGT,N,France,2016-S645,Rectum,Female,White,94,Indoors,Autumn,25-48,24-36,22.9,Normal Weight,Natural,2016-S645-L6
+WCME_1538,Rectum,GACATAGTACTATCTG,N,France,2016-S646,Rectum,Female,White,80,Indoors,Autumn,25-48,24-36,27.5,Overweight,Natural,2016-S646-L6
+WCME_1544,Rectum,ACGCTACTACTATCTG,N,France,2016-S647,Rectum,Female,White,89,Hospital,Autumn,25-48,24-36,26.2,Overweight,Accident,2016-S647-L6
+WCME_1548,Rectum,ACGCTACTTCGACGAG,N,France,2016-S648,Rectum,Male,White,89,Hospital,Autumn,Less24,<24,28.1,Overweight,Natural,2016-S648-L6
+WCME_1558,Rectum,ACTCACTGCTGCGTGT,N,France,2016-S650,Rectum,Female,White,84,Indoors,Winter,25-48,36-48,17.3,Underweight,Natural,2016-S650-L6
+WCME_1568,Rectum,GACATAGTCTACTATA,N,France,2016-S652,Rectum,Female,White,91,Hospital,Winter,25-48,24-36,16.6,Underweight,Natural,2016-S652-L6
+WCME_1574,Rectum,GTCTGCTACTGCGTGT,N,France,2016-S653,Rectum,Female,White,80,Indoors,Winter,25-48,24-36,26.1,Overweight,Natural,2016-S653-L6
+WCME_160,Rectum,GACATAGTACTATCTG,N,USA,2014-S36,Rectum,Female,White,40,Indoors,Spring,Less48,Less24,20.9,Normal Weight,Accident,WCME_160
+WCME_172,Rectum,CGAGAGTTTAGCGAGT,N,USA,2014-S38,Rectum,Male,Black,61,Indoors,Spring,More48,Great73,17.2,Underweight,Natural,WCME_172
+WCME_184,Rectum,TATAGCGAACTATCTG,N,USA,2014-S40,Rectum,Female,White,44,Indoors,Spring,Less48,Less24,44.1,Morbid Obesity,Natural,WCME_184
+WCME_19,Rectum,GATCTACGCGTGAGTG,N,USA,2014-S5,Rectum,Male,Black,22,Outdoors,Spring,Less48,25-48,23.2,Normal Weight,Homicide,WCME_19
+WCME_198,Rectum,GTCTGCTACTGCGTGT,N,USA,2014-S42,Rectum,Male,White,34,Indoors,Spring,Less48,25-48,36.4,Severe Obesity,Accident,WCME_198
+WCME_204,Rectum,GACATAGTATCGTACG,N,USA,2014-S43,Rectum,Female,White,20,Indoors,Spring,Less48,25-48,25.2,Overweight,Accident,WCME_204
+WCME_211,Rectum,GACATAGTGACACCGT,N,USA,2014-S44,Rectum,Male,White,53,Indoors,Spring,More48,49-72,35,Severe Obesity,Accident,WCME_211
+WCME_218,Rectum,ACTACGACTAGCGAGT,N,USA,2014-S45,Rectum,Male,Black,41,Indoors,Spring,Less48,25-48,47.1,Morbid Obesity,Natural,WCME_218
+WCME_239,Rectum,CGAAGTATGTCAGATA,N,USA,2014-S52,Rectum,Male,Black,62,Indoors,Spring,More48,Great73,23.6,Normal Weight,Natural,WCME_239
+WCME_243,Rectum,TAGCAGCTTACGAGAC,N,USA,2014-S55,Rectum,Male,White,48,Indoors,Spring,Less48,25-48,29,Overweight,Natural,WCME_243
+WCME_25,Rectum,ACGTGCGCCTGCGTGT,N,USA,2014-S6,Rectum,Male,White,30,Indoors,Spring,Less48,25-48,32.4,Obese,Suicide,WCME_25
+WCME_252,Rectum,TCTCTATGACGTCTCG,N,USA,2014-S57,Rectum,Female,Black,50,Indoors,Spring,More48,49-72,24.8,Normal Weight,Accident,WCME_252
+WCME_280,Rectum,ATAGTACCCTACTATA,N,USA,2014-S56,Rectum,Female,Black,60,Indoors,Spring,Less48,25-48,21.5,Normal Weight,Natural,WCME_280
+WCME_281,Rectum,ATAGTACCCGTTACTA,N,USA,2014-S46,Rectum,Female,Black,66,Indoors,Spring,Less48,Less24,23.5,Normal Weight,Natural,WCME_281
+WCME_284,Rectum,ACGTGCGCGTCAGATA,N,USA,2014-S59,Rectum,Female,White,58,Indoors,Spring,Less48,Less24,29.8,Overweight,Suicide,WCME_284
+WCME_289,Rectum,ACGTGCGCGATCGTGT,N,USA,2014-S60,Rectum,Female,White,50,Indoors,Spring,Less48,Less24,22,Normal Weight,Accident,WCME_289
+WCME_301,Rectum,TCTCTATGCGTTACTA,N,USA,2014-S71,Rectum,Female,Black,19,Indoors,Summer,Less48,25-48,22.3,Normal Weight,Accident,WCME_301
+WCME_308,Rectum,AACGCTGATCATCGAG,N,USA,2014-S74,Rectum,Male,Black,53,Outdoors,Summer,Less48,25-48,32.4,Obese,Accident,WCME_308
+WCME_31,Rectum,GATCTACGTACGAGAC,N,USA,2014-S7,Rectum,Male,White,41,Indoors,Spring,Less48,25-48,27,Overweight,Accident,WCME_31
+WCME_313,Rectum,TGCTCGTATACGAGAC,N,USA,2014-S75,Rectum,Male,Black,65,Outdoors,Summer,Less48,Less24,22.2,Normal Weight,Homicide,WCME_313
+WCME_320,Rectum,AACGCTGAACGTCTCG,N,USA,2014-S76,Rectum,Male,Black,68,Outdoors,Summer,Less48,Less24,32,Obese,Natural,WCME_320
+WCME_332,Rectum,CTCGACTTGACACCGT,N,USA,2014-S79,Rectum,Male,Black,32,Vehicular,Summer,Less48,Less24,28.9,Overweight,Homicide,WCME_332
+WCME_339,Rectum,TCTCTATGGATCGTGT,N,USA,2014-S80,Rectum,Female,White,50,Indoors,Summer,Less48,25-48,15.8,Underweight,Natural,WCME_339
+WCME_345,Rectum,GACATAGTTCATCGAG,N,USA,2014-S82,Rectum,Female,White,42,Indoors,Summer,Less48,25-48,15.6,Underweight,Suicide,WCME_345
+WCME_351,Rectum,ACGCTACTGATCGTGT,N,USA,2014-S83,Rectum,Male,White,24,Outdoors,Summer,Less48,25-48,26.7,Overweight,Accident,WCME_351
+WCME_358,Rectum,ACTACGACTCATCGAG,N,USA,2014-S84,Rectum,Male,Black,41,Indoors,Summer,Less48,25-48,37.2,Severe Obesity,Accident,WCME_358
+WCME_372,Rectum,CTCGACTTCGTGAGTG,N,USA,2014-S85,Rectum,Male,Black,24,Outdoors,Summer,Less48,Less24,28.1,Overweight,Homicide,WCME_372
+WCME_379,Rectum,CGAAGTATACTATCTG,N,USA,2014-S88,Rectum,Male,Black,43,Indoors,Summer,Less48,Less24,25,Overweight,Homicide,WCME_379
+WCME_38,Rectum,ACGTGCGCGACACCGT,N,USA,2014-S8,Rectum,Female,White,40,Indoors,Spring,Less48,Less24,51.6,Super Obese,Accident,WCME_38
+WCME_385,Rectum,TGCTCGTAGGATATCT,N,USA,2014-S91,Rectum,Male,White,31,Indoors,Summer,Less48,25-48,28.5,Overweight,Accident,WCME_385
+WCME_392,Rectum,GCGTATACCTGCGTGT,N,USA,2014-S92,Rectum,Male,White,40,Indoors,Summer,Less48,25-48,39.1,Severe Obesity,Accident,WCME_392
+WCME_399,Rectum,TAGCAGCTCTGCGTGT,N,USA,2014-S106,Rectum,Female,White,24,Indoors,Summer,Less48,25-48,33.1,Obese,Accident,WCME_399
+WCME_406,Rectum,ATAGTACCCTGCGTGT,N,USA,2014-S110,Rectum,Female,White,61,Indoors,Summer,Less48,25-48,40.2,Morbid Obesity,Accident,WCME_406
+WCME_412,Rectum,CTCGACTTAGAGTCAC,N,USA,2014-S111,Rectum,Female,Black,24,Outdoors,Summer,Less48,Less24,unknown,Unknown,Homicide,WCME_412
+WCME_418,Rectum,CGAAGTATGGATATCT,N,USA,2014-S114,Rectum,Male,Black,61,Indoors,Summer,More48,Great73,19.2,Normal Weight,Accident,WCME_418
+WCME_424,Rectum,CGAAGTATTACGAGAC,N,USA,2014-S116,Rectum,Female,Black,50,Indoors,Summer,More48,Great73,14.8,Underweight,Natural,WCME_424
+WCME_431,Rectum,CGAAGTATGATCGTGT,N,USA,2014-S118,Rectum,Female,White,28,Indoors,Summer,Less48,Less24,24,Normal Weight,Accident,WCME_431
+WCME_439,Rectum,ACGTGCGCCTGCGTGT,N,USA,2014-S119,Rectum,Female,White,42,Indoors,Summer,Less48,25-48,35.3,Severe Obesity,Natural,WCME_439
+WCME_45,Rectum,TGCTCGTAACTATCTG,N,USA,2014-S9,Rectum,Female,White,49,Outdoors,Spring,Less48,25-48,26.8,Overweight,Homicide,WCME_45
+WCME_453,Rectum,CTCGACTTGGATATCT,N,USA,2014-S132,Rectum,Male,White,65,Indoors,Summer,Less48,25-48,27.6,Overweight,Accident,WCME_453
+WCME_460,Rectum,ATAGTACCGACACCGT,N,USA,2014-S140,Rectum,Male,Black,55,Indoors,Summer,Less48,25-48,18.4,Underweight,Natural,WCME_460
+WCME_466,Rectum,CGAAGTATTCATCGAG,N,USA,2014-S141,Rectum,Female,White,27,Indoors,Summer,Less48,25-48,26,Overweight,Accident,WCME_466
+WCME_473,Rectum,GATCTACGTCGACGAG,N,USA,2014-S143,Rectum,Male,Black,66,Vehicular,Summer,Less48,25-48,23.5,Normal Weight,Accident,WCME_473
+WCME_480,Rectum,GTAACGAGAGAGTCAC,N,USA,2014-S146,Rectum,Male,Black,45,Indoors,Summer,Less48,Less24,48.1,Morbid Obesity,Natural,WCME_480
+WCME_487,Rectum,GCGTATACTCATCGAG,N,USA,2014-S147,Rectum,Male,White,33,Indoors,Summer,Less48,25-48,27.5,Overweight,Accident,WCME_487
+WCME_493,Rectum,ATAGTACCTAGCGAGT,N,USA,2014-S300,Rectum,Female,Black,30,Indoors,Autumn,Less48,25-48,27.6,Overweight,Homicide,WCME_493
+WCME_499,Rectum,ACGTGCGCTCGACGAG,N,USA,2014-S347,Rectum,Male,White,40,Indoors,Autumn,More48,Great73,24.7,Normal Weight,Accident,WCME_499
+WCME_506,Rectum,TAGCAGCTGACACCGT,N,USA,2014-S348,Rectum,Female,Black,57,Indoors,Autumn,Less48,25-48,22.1,Normal Weight,Natural,WCME_506
+WCME_516,Rectum,ATAGTACCGTCAGATA,N,USA,2015-S1,Rectum,Male,Black,22,Outdoors,Spring,More48,Great73,18.1,Underweight,Homicide,WCME_516
+WCME_52,Rectum,GATCTACGATCGTACG,N,USA,2014-S10,Rectum,Male,Black,51,Indoors,Spring,Less48,25-48,27.5,Overweight,Natural,WCME_52
+WCME_524,Rectum,CGAAGTATTAGCGAGT,N,USA,2015-S13,Rectum,Male,White,36,Indoors,Winter,Less48,25-48,20.5,Normal Weight,Accident,WCME_524
+WCME_532,Rectum,GCGTATACTCGACGAG,N,USA,2015-S14,Rectum,Female,White,27,Indoors,Winter,More48,49-72,20.4,Normal Weight,Accident,WCME_532
+WCME_540,Rectum,TAGCAGCTCGTGAGTG,N,USA,2015-S15,Rectum,Male,White,49,Indoors,Winter,Less48,Less24,39.6,Severe Obesity,Natural,WCME_540
+WCME_548,Rectum,AACGCTGAGATCGTGT,N,USA,2015-S17,Rectum,Male,White,20,Indoors,Spring,Less48,Less24,35.9,Severe Obesity,Accident,WCME_548
+WCME_555,Rectum,CGAAGTATCGTGAGTG,N,USA,2015-S20,Rectum,Male,White,34,Indoors,Spring,Less48,25-48,44.9,Morbid Obesity,Accident,WCME_555
+WCME_563,Rectum,AACGCTGATCATCGAG,N,USA,2015-S23,Rectum,Male,White,33,Indoors,Spring,Less48,Less24,27.3,Overweight,Accident,WCME_563
+WCME_570,Rectum,GTAACGAGATCGTACG,N,USA,2015-S25,Rectum,Male,Black,21,Vehicular,Spring,Less48,Less24,29.8,Overweight,Homicide,WCME_570
+WCME_578,Rectum,CTCGACTTACGTCTCG,N,USA,2015-S27,Rectum,Male,Black,80,Hospital,Spring,Less48,25-48,29.2,Overweight,Natural,WCME_578
+WCME_58,Rectum,GTAACGAGAGAGTCAC,N,USA,2014-S12,Rectum,Male,White,42,Indoors,Spring,Less48,Less24,41.1,Morbid Obesity,Accident,WCME_58
+WCME_601,Rectum,GATCTACGCGTGAGTG,N,USA,2015-S34,Rectum,Female,Black,44,Hospital,Spring,More48,49-72,30.6,Obese,Accident,WCME_601
+WCME_615,Rectum,ATAGTACCGGATATCT,N,USA,2015-S39,Rectum,Female,White,31,Hospital,Spring,Less48,25-48,30.1,Obese,Accident,WCME_615
+WCME_641,Rectum,TGCTCGTACGTGAGTG,N,USA,2015-S44,Rectum,Male,White,31,Indoors,Spring,Less48,25-48,31,Obese,Accident,WCME_641
+WCME_649,Rectum,AACGCTGAGACACCGT,N,USA,2015-S48,Rectum,Male,Black,38,Indoors,Spring,Less48,Less24,17.7,Underweight,Accident,WCME_649
+WCME_65,Rectum,AACGCTGACTGCGTGT,N,USA,2014-S13,Rectum,Male,White,43,Indoors,Spring,Less48,Less24,27.4,Overweight,Natural,WCME_65
+WCME_657,Rectum,ACGTGCGCTAGCGAGT,N,USA,2015-S49,Rectum,Female,Black,47,Outdoors,Spring,Less48,Less24,31.6,Obese,Accident,WCME_657
+WCME_665,Rectum,GATCTACGGATCGTGT,N,USA,2015-S51,Rectum,Male,Black,25,Indoors,Spring,Less48,Less24,35.2,Severe Obesity,Homicide,WCME_665
+WCME_672,Rectum,TGCTCGTAGGATATCT,N,USA,2015-S57,Rectum,Male,Black,49,Indoors,Spring,Less48,25-48,33.8,Obese,Accident,WCME_672
+WCME_680,Rectum,TAGCAGCTTCATCGAG,N,USA,2015-S58,Rectum,Female,White,49,Indoors,Spring,Less48,25-48,53.7,Super Obese,Accident,WCME_680
+WCME_688,Rectum,AACGCTGAGGATATCT,N,USA,2015-S63,Rectum,Male,White,42,Indoors,Spring,More48,49-72,29.4,Overweight,Accident,WCME_688
+WCME_696,Rectum,AACGCTGAACTATCTG,N,USA,2015-S65,Rectum,Male,White,62,Hospital,Spring,Less48,25-48,32.1,Obese,Natural,WCME_696
+WCME_7,Rectum,TAGCAGCTCTACTATA,N,USA,2014-S2,Rectum,Female,White,42,Indoors,Spring,Less48,25-48,45.8,Morbid Obesity,Natural,WCME_7
+WCME_704,Rectum,GATCTACGTAGCGAGT,N,USA,2015-S67,Rectum,Male,Black,26,Hospital,Spring,Less48,25-48,27,Overweight,Homicide,WCME_704
+WCME_711,Rectum,GCGTATACTACGAGAC,N,USA,2015-S70,Rectum,Male,Black,88,Indoors,Spring,Less48,25-48,16.8,Underweight,Natural,WCME_711
+WCME_719,Rectum,GCGTATACAGAGTCAC,N,USA,2015-S72,Rectum,Male,White,79,Hospital,Winter,Less48,25-48,25.2,Overweight,Accident,WCME_719
+WCME_727,Rectum,GTAACGAGAGAGTCAC,N,USA,2015-S74,Rectum,Male,Black,34,Hospital,Winter,Less48,25-48,33.5,Obese,Homicide,WCME_727
+WCME_742,Rectum,CGTAGCGACTGCGTGT,N,USA,2015-S78,Rectum,Female,White,44,Indoors,Spring,More48,49-72,32.1,Obese,Accident,WCME_742
+WCME_750,Rectum,ACTCACTGGGATATCT,N,USA,2015-S79,Rectum,Male,White,28,Indoors,Spring,Less48,Less24,21.7,Normal Weight,Accident,WCME_750
+WCME_758,Rectum,ACGCTACTCTGCGTGT,N,USA,2015-S82,Rectum,Male,White,49,Indoors,Spring,More48,Great73,30.8,Obese,Accident,WCME_758
+WCME_773,Rectum,CGAGAGTTTCATCGAG,N,USA,2015-S88,Rectum,Female,White,24,Indoors,Spring,Less48,Less24,43.9,Morbid Obesity,Accident,WCME_773
+WCME_781,Rectum,GACATAGTGACACCGT,N,USA,2015-S89,Rectum,Male,Black,70,Outdoors,Spring,Less48,Less24,21.5,Normal Weight,Accident,WCME_781
+WCME_789,Rectum,GACATAGTCTGCGTGT,N,USA,2015-S92,Rectum,Female,Black,24,Hospital,Spring,Less48,Less24,27,Overweight,Natural,WCME_789
+WCME_797,Rectum,GACATAGTTACGAGAC,N,USA,2015-S94,Rectum,Male,Black,53,Indoors,Spring,Less48,Less24,27.5,Overweight,Accident,WCME_797
+WCME_805,Rectum,GTCTATGATCATCGAG,N,USA,2015-S96,Rectum,Male,White,46,Indoors,Spring,Less48,Less24,27.5,Overweight,Accident,WCME_805
+WCME_813,Rectum,ACTACGACCGTGAGTG,N,USA,2015-S97,Rectum,Female,White,36,Indoors,Spring,Less48,25-48,25.8,Overweight,Accident,WCME_813
+WCME_821,Rectum,ACGCTACTACGTCTCG,N,USA,2015-S98,Rectum,Male,White,39,Indoors,Spring,Less48,25-48,28.7,Overweight,Accident,WCME_821
+WCME_828,Rectum,ACGCTACTGGATATCT,N,USA,2015-S99,Rectum,Female,Black,61,Indoors,Spring,More48,Great73,44.3,Morbid Obesity,Natural,WCME_828
+WCME_836,Rectum,ACGCTACTAGAGTCAC,N,USA,2015-S141,Rectum,Male,Black,30,Indoors,Spring,Less48,25-48,21.6,Normal Weight,Homicide,WCME_836
+WCME_843,Rectum,ACTACGACGACACCGT,N,USA,2015-S176,Rectum,Male,Black,43,Indoors,Spring,More48,49-72,33.4,Obese,Homicide,WCME_843
+WCME_85,Rectum,GTAACGAGTCATCGAG,N,USA,2014-S19,Rectum,Male,Black,28,Outdoors,Spring,Less48,Less24,24,Normal Weight,Homicide,WCME_85
+WCME_858,Rectum,TATAGCGATCGACGAG,N,USA,2015-S193,Rectum,Male,Black,26,Hospital,Spring,Less48,25-48,22.7,Normal Weight,Homicide,WCME_858
+WCME_866,Rectum,ACTCACTGGATCGTGT,N,USA,2015-S194,Rectum,Male,Black,23,Hospital,Spring,Less48,25-48,30,Obese,Accident,WCME_866
+WCME_874,Rectum,ACTACGACAGAGTCAC,N,USA,2015-S196,Rectum,Female,Black,27,Vehicular,Spring,Less48,Less24,unknown,Unknown,Accident,WCME_874
+WCME_882,Rectum,TAGTCTCCCGTTACTA,N,USA,2015-S197,Rectum,Male,Black,20,Hospital,Spring,Less48,25-48,43.9,Morbid Obesity,Homicide,WCME_882
+WCME_890,Rectum,TATAGCGATAGCGAGT,N,USA,2015-S203,Rectum,Male,Black,24,Vehicular,Spring,Less48,Less24,unknown,Unknown,Homicide,WCME_890
+WCME_898,Rectum,TGAGTACGTAGCGAGT,N,USA,2015-S204,Rectum,Female,White,35,Indoors,Spring,Less48,Less24,36.6,Severe Obesity,Accident,WCME_898
+WCME_913,Rectum,CGAGAGTTCTGCGTGT,N,USA,2015-S209,Rectum,Male,White,20,Indoors,Spring,Less48,Less24,21.9,Normal Weight,Accident,WCME_913
+WCME_921,Rectum,TAGTCTCCGTCAGATA,N,USA,2015-S213,Rectum,Male,White,36,Indoors,Spring,Less48,Less24,31,Obese,Accident,WCME_921
+WCME_925,Rectum,TGAGTACGTAGCGAGT,N,USA,2014-S94,Rectum,Female,Black,26,Indoors,Summer,Less48,25-48,35.6,Severe Obesity,Suicide,WCME_925
+WCME_932,Rectum,ACGCTACTATCGTACG,N,USA,2014-S121,Rectum,Male,White,34,Indoors,Summer,Less48,Less24,26.5,Overweight,Suicide,WCME_932
+WCME_940,Rectum,CGAGAGTTTAGCGAGT,N,USA,2015-S3,Rectum,Female,White,58,Indoors,Spring,Less48,Less24,26.5,Overweight,Suicide,WCME_940
+WCME_943,Rectum,CGAGAGTTCGTGAGTG,N,USA,2015-S64,Rectum,Female,White,45,Indoors,Spring,More48,49-72,31.8,Obese,Suicide,WCME_943
+WCME_961,Rectum,ACGCTACTGACACCGT,N,USA,2015-S595,Rectum,Female,Black,36,Indoors,Winter,Less48,25-48,31.7,Obese,Accident,WCME_961
+WCME_966,Rectum,ACTCACTGTCATCGAG,N,USA,2015-S587,Rectum,Female,Black,56,Hospital,Winter,Less48,Less24,16.5,Underweight,Natural,WCME_966
+WCME_967,Rectum,ACTCACTGCGTGAGTG,N,USA,2015-S574,Rectum,Male,White,19,Outdoors,Winter,Less48,Less24,23.1,Normal Weight,Suicide,WCME_967
+WCME_988,Rectum,TAGTCTCCTAGCGAGT,N,USA,2015-S512,Rectum,Male,White,51,Indoors,Winter,Less48,Less24,24.6,Normal Weight,Natural,WCME_988
