@@ -34,6 +34,9 @@ def _load_asv(stamp):
     df.index = df.index.astype(str)
     return df.astype(np.int64)
 
+_PMI48 = {"Less24": "1: up to 48 h", "25-48": "1: up to 48 h", "Less48": "1: up to 48 h",
+          "49-72": "2: over 48 h", "More73": "2: over 48 h", "More48": "2: over 48 h"}
+
 @st.cache_data(show_spinner=False)
 def _load_meta(stamp):
     p = DATA / "metadata.csv"
@@ -44,6 +47,10 @@ def _load_meta(stamp):
     m[idc] = m[idc].astype(str)
     m = m.drop_duplicates(idc).set_index(idc)
     m.index.name = "sample.id"
+    # BroadPMI mixes fine bins (Less24, 25-48, 49-72, More73) with coarse ones (Less48, More48). The only split
+    # every label agrees on is 48 hours, so add a clean two-level column built from it.
+    if "BroadPMI" in m.columns and set(m["BroadPMI"].dropna().astype(str)) <= set(_PMI48):
+        m["PMI_48h"] = m["BroadPMI"].map(lambda v: _PMI48.get(str(v)) if pd.notna(v) else None)
     return m
 
 def load_taxa():
@@ -270,7 +277,7 @@ def factor_options(meta, max_levels=40):
     return [c for c in meta.columns if c not in skip and 2 <= meta[c].nunique() <= max_levels]
 
 def default_factor(options):
-    for c in ["BroadPMI", "FinePMI", "Season"]:
+    for c in ["PMI_48h", "BroadPMI", "FinePMI", "Season"]:
         if c in options:
             return options.index(c)
     return 0
